@@ -1,0 +1,6002 @@
+[
+  {
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genre": "Drama",
+    "clue": "A banker sentenced to life in prison befriends a fellow inmate and quietly plans his way out."
+  },
+  {
+    "title": "The Godfather",
+    "year": 1972,
+    "genre": "Crime",
+    "clue": "The aging head of a mafia family hands control of his empire to his reluctant youngest son."
+  },
+  {
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": "Action",
+    "clue": "A masked vigilante faces a chaotic criminal who just wants to watch the city burn."
+  },
+  {
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "genre": "Crime",
+    "clue": "Two hitmen, a boxer and a gangster wife cross paths in interlocking Los Angeles stories."
+  },
+  {
+    "title": "Forrest Gump",
+    "year": 1994,
+    "genre": "Drama",
+    "clue": "A kind-hearted man from Alabama stumbles through decades of American history."
+  },
+  {
+    "title": "Inception",
+    "year": 2010,
+    "genre": "Sci-Fi",
+    "clue": "A thief who steals secrets from dreams is hired to plant an idea instead."
+  },
+  {
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": "Sci-Fi",
+    "clue": "A hacker learns that his whole world is a simulation run by machines."
+  },
+  {
+    "title": "Jurassic Park",
+    "year": 1993,
+    "genre": "Adventure",
+    "clue": "Visitors to a prehistoric island run for their lives when cloned dinosaurs escape."
+  },
+  {
+    "title": "Titanic",
+    "year": 1997,
+    "genre": "Romance",
+    "clue": "Two young lovers from different classes meet aboard a doomed ocean liner."
+  },
+  {
+    "title": "Spirited Away",
+    "year": 2001,
+    "genre": "Animation",
+    "clue": "A girl must work in a bathhouse for spirits to free her parents, who were turned into pigs."
+  },
+  {
+    "title": "Back to the Future",
+    "year": 1985,
+    "genre": "Sci-Fi",
+    "clue": "A teenager is accidentally sent 30 years into the past in a time-traveling car."
+  },
+  {
+    "title": "The Lion King",
+    "year": 1994,
+    "genre": "Animation",
+    "clue": "A young prince flees his kingdom after his father's murder, then returns to claim his place."
+  },
+  {
+    "title": "Parasite",
+    "year": 2019,
+    "genre": "Thriller",
+    "clue": "A poor family schemes its way into working for a wealthy household, with shocking results."
+  },
+  {
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "clue": "Astronauts travel through a wormhole in search of a new home for humanity."
+  },
+  {
+    "title": "Toy Story",
+    "year": 1995,
+    "genre": "Animation",
+    "clue": "A cowboy doll feels threatened when a flashy space ranger becomes his owner new favorite."
+  },
+  {
+    "title": "Casablanca",
+    "year": 1942,
+    "genre": "Romance",
+    "clue": "A cafe owner in occupied Morocco must choose between love and letting a woman flee with her husband."
+  },
+  {
+    "title": "Citizen Kane",
+    "year": 1941,
+    "genre": "Drama",
+    "clue": "A reporter investigates a deceased tycoon whose last whispered word was the name of a sled."
+  },
+  {
+    "title": "Gone with the Wind",
+    "year": 1939,
+    "genre": "Drama",
+    "clue": "A Southern belle clings to her plantation through the Civil War while chasing a man who doesn't love her."
+  },
+  {
+    "title": "Singin in the Rain",
+    "year": 1952,
+    "genre": "Musical",
+    "clue": "A silent film studio scrambles when talkies arrive, helped by a chorus girl with the right voice."
+  },
+  {
+    "title": "12 Angry Men",
+    "year": 1957,
+    "genre": "Drama",
+    "clue": "One dissenting juror slowly sways eleven others in a sweltering room deliberating a boy's murder charge."
+  },
+  {
+    "title": "Rear Window",
+    "year": 1954,
+    "genre": "Thriller",
+    "clue": "A photographer confined to a wheelchair believes he watched his neighbor commit a murder across the courtyard."
+  },
+  {
+    "title": "Vertigo",
+    "year": 1958,
+    "genre": "Thriller",
+    "clue": "A retired cop with a fear of heights becomes obsessed with a mysterious woman he was hired to follow."
+  },
+  {
+    "title": "Psycho",
+    "year": 1960,
+    "genre": "Thriller",
+    "clue": "A woman on the run stops at a remote motel run by a shy young man with a very controlling mother."
+  },
+  {
+    "title": "Ben-Hur",
+    "year": 1959,
+    "genre": "Drama",
+    "clue": "A Jewish prince is betrayed, enslaved by Romans, and returns to challenge his old friend in a chariot race."
+  },
+  {
+    "title": "Lawrence of Arabia",
+    "year": 1962,
+    "genre": "War",
+    "clue": "A British officer leads Arab tribes in revolt against Ottoman forces across a vast and merciless desert."
+  },
+  {
+    "title": "The Good the Bad and the Ugly",
+    "year": 1966,
+    "genre": "Western",
+    "clue": "Three ruthless men race each other to find a buried cache of Confederate gold during the Civil War."
+  },
+  {
+    "title": "Doctor Zhivago",
+    "year": 1965,
+    "genre": "Romance",
+    "clue": "A Russian poet and physician is torn between his wife and a passionate love amid revolution and war."
+  },
+  {
+    "title": "On the Waterfront",
+    "year": 1954,
+    "genre": "Drama",
+    "clue": "A washed-up boxer on the docks wrestles with his conscience before testifying against a corrupt union boss."
+  },
+  {
+    "title": "All About Eve",
+    "year": 1950,
+    "genre": "Drama",
+    "clue": "A seemingly innocent young admirer insinuates herself into a celebrated actress's life to steal her career."
+  },
+  {
+    "title": "Sunset Boulevard",
+    "year": 1950,
+    "genre": "Drama",
+    "clue": "A struggling screenwriter becomes entangled with a delusional faded silent-film star in her crumbling mansion."
+  },
+  {
+    "title": "High Noon",
+    "year": 1952,
+    "genre": "Western",
+    "clue": "A marshal must face a killer's gang alone on his wedding day after the townspeople refuse to help."
+  },
+  {
+    "title": "Shane",
+    "year": 1953,
+    "genre": "Western",
+    "clue": "A mysterious gunfighter rides into a homesteading family's life and must protect them from a cattle baron."
+  },
+  {
+    "title": "The Searchers",
+    "year": 1956,
+    "genre": "Western",
+    "clue": "An obsessed veteran spends years hunting for his niece taken by the tribe that murdered her family."
+  },
+  {
+    "title": "Stagecoach",
+    "year": 1939,
+    "genre": "Western",
+    "clue": "A group of strangers crossing Apache territory in a coach must confront the wilderness and each other."
+  },
+  {
+    "title": "Rio Bravo",
+    "year": 1959,
+    "genre": "Western",
+    "clue": "A sheriff holds a killer in a small-town jail with only a drunk, an old man, and a cocky kid to help."
+  },
+  {
+    "title": "The Magnificent Seven",
+    "year": 1960,
+    "genre": "Western",
+    "clue": "Hired gunfighters agree to defend a poor Mexican village against a ruthless outlaw and his army."
+  },
+  {
+    "title": "A Fistful of Dollars",
+    "year": 1964,
+    "genre": "Western",
+    "clue": "A lone drifter plays two feuding crime families against each other in a lawless border town."
+  },
+  {
+    "title": "The Wild Bunch",
+    "year": 1969,
+    "genre": "Western",
+    "clue": "Aging outlaws plan one last robbery near the border as the era of the frontier closes around them."
+  },
+  {
+    "title": "The Great Escape",
+    "year": 1963,
+    "genre": "War",
+    "clue": "Allied POWs meticulously dig tunnels to execute a mass breakout from a German prison camp."
+  },
+  {
+    "title": "The Bridge on the River Kwai",
+    "year": 1957,
+    "genre": "War",
+    "clue": "A British colonel grows obsessed with constructing a railway crossing for his captors to prove British pride."
+  },
+  {
+    "title": "Paths of Glory",
+    "year": 1957,
+    "genre": "War",
+    "clue": "A French general orders a suicidal WWI assault, then court-martials three innocent soldiers when it fails."
+  },
+  {
+    "title": "Stalag 17",
+    "year": 1953,
+    "genre": "War",
+    "clue": "Suspicion grows in a German POW barracks when a cynical loner is accused of being an informant."
+  },
+  {
+    "title": "The Longest Day",
+    "year": 1962,
+    "genre": "War",
+    "clue": "The D-Day landing at Normandy is shown through Allied and German eyes on June 6, 1944."
+  },
+  {
+    "title": "Twelve OClock High",
+    "year": 1949,
+    "genre": "War",
+    "clue": "A tough general takes command of a struggling American bomber group in England and pushes them hard."
+  },
+  {
+    "title": "From Here to Eternity",
+    "year": 1953,
+    "genre": "War",
+    "clue": "Soldiers stationed in Hawaii before the attack on Pearl Harbor navigate desire, loyalty, and violence."
+  },
+  {
+    "title": "All Quiet on the Western Front",
+    "year": 1930,
+    "genre": "War",
+    "clue": "A young German recruit discovers the brutal reality of WWI trenches far from the patriotism he was promised."
+  },
+  {
+    "title": "The Guns of Navarone",
+    "year": 1961,
+    "genre": "War",
+    "clue": "A commando team must scale a cliff to destroy massive German cannons blocking Allied warships."
+  },
+  {
+    "title": "Grand Illusion",
+    "year": 1937,
+    "genre": "War",
+    "clue": "French WWI prisoners of varying classes forge unexpected bonds while attempting to escape a German fortress."
+  },
+  {
+    "title": "An American in Paris",
+    "year": 1951,
+    "genre": "Musical",
+    "clue": "A GI studying art abroad falls in love with a French girl already promised to another man."
+  },
+  {
+    "title": "The Sound of Music",
+    "year": 1965,
+    "genre": "Musical",
+    "clue": "A spirited governess transforms a strict Austrian household and falls in love before war forces them to flee."
+  },
+  {
+    "title": "West Side Story",
+    "year": 1961,
+    "genre": "Musical",
+    "clue": "Two teenagers from rival street gangs fall in love in New York in a modern retelling of feuding families."
+  },
+  {
+    "title": "My Fair Lady",
+    "year": 1964,
+    "genre": "Musical",
+    "clue": "A linguistics professor bets he can transform a Cockney flower girl into a convincing high-society debutante."
+  },
+  {
+    "title": "Gigi",
+    "year": 1958,
+    "genre": "Musical",
+    "clue": "A young Parisian girl being groomed as a courtesan charms a bored socialite who slowly realizes he loves her."
+  },
+  {
+    "title": "The King and I",
+    "year": 1956,
+    "genre": "Musical",
+    "clue": "A British governess arrives in Siam to teach royal children and clashes charmingly with the stubborn monarch."
+  },
+  {
+    "title": "Guys and Dolls",
+    "year": 1955,
+    "genre": "Musical",
+    "clue": "A gambler bets he can take a prim missionary to Havana while his friend's showgirl waits for a ring."
+  },
+  {
+    "title": "Easter Parade",
+    "year": 1948,
+    "genre": "Musical",
+    "clue": "A vaudeville dancer bets he can make any chorus girl a star after his long-time partner leaves him."
+  },
+  {
+    "title": "Funny Face",
+    "year": 1957,
+    "genre": "Musical",
+    "clue": "A fashion photographer transforms a bookish Greenwich Village girl into a Paris modeling sensation."
+  },
+  {
+    "title": "Yankee Doodle Dandy",
+    "year": 1942,
+    "genre": "Musical",
+    "clue": "The life of song-and-dance legend George M. Cohan is told from vaudeville boyhood to Broadway triumph."
+  },
+  {
+    "title": "Meet Me in St Louis",
+    "year": 1944,
+    "genre": "Musical",
+    "clue": "A family faces an unwanted move to New York across four seasons, anchored by a beloved holiday song."
+  },
+  {
+    "title": "Oklahoma",
+    "year": 1955,
+    "genre": "Musical",
+    "clue": "A cowboy and a farmhand rival for a country girl's heart on the Territory just before it becomes a state."
+  },
+  {
+    "title": "Lili",
+    "year": 1953,
+    "genre": "Musical",
+    "clue": "An orphaned French girl joins a traveling carnival and falls for a bitter puppeteer through his marionettes."
+  },
+  {
+    "title": "Show Boat",
+    "year": 1951,
+    "genre": "Musical",
+    "clue": "Romance, heartbreak, and time pass aboard a traveling Mississippi showboat across several decades."
+  },
+  {
+    "title": "Roman Holiday",
+    "year": 1953,
+    "genre": "Romance",
+    "clue": "A bored princess slips her handlers in Rome and spends a day with a reporter hiding who she really is."
+  },
+  {
+    "title": "Sabrina",
+    "year": 1954,
+    "genre": "Romance",
+    "clue": "A chauffeur's daughter returns from Paris transformed and catches the eye of both brothers she serves."
+  },
+  {
+    "title": "An Affair to Remember",
+    "year": 1957,
+    "genre": "Romance",
+    "clue": "Two strangers fall in love aboard a ship and agree to meet atop a New York skyscraper in six months."
+  },
+  {
+    "title": "Breakfast at Tiffanys",
+    "year": 1961,
+    "genre": "Romance",
+    "clue": "A free-spirited New York woman befriends her upstairs neighbor, a kept man who wants to become a writer."
+  },
+  {
+    "title": "Ninotchka",
+    "year": 1939,
+    "genre": "Romance",
+    "clue": "A stern Soviet envoy sent to retrieve straying comrades is slowly won over by a witty Parisian playboy."
+  },
+  {
+    "title": "To Catch a Thief",
+    "year": 1955,
+    "genre": "Romance",
+    "clue": "A reformed jewel burglar on the French Riviera must expose a copycat to clear his name with an heiress."
+  },
+  {
+    "title": "Summertime",
+    "year": 1955,
+    "genre": "Romance",
+    "clue": "A lonely American secretary on vacation in Venice falls unexpectedly in love with a charming antique dealer."
+  },
+  {
+    "title": "Now Voyager",
+    "year": 1942,
+    "genre": "Romance",
+    "clue": "A repressed Boston woman blooms after a sanatorium stay and finds a bittersweet love aboard a cruise ship."
+  },
+  {
+    "title": "Random Harvest",
+    "year": 1942,
+    "genre": "Romance",
+    "clue": "An amnesiac WWI veteran builds a new life, forgetting the woman he married, until fate reunites them."
+  },
+  {
+    "title": "Pillow Talk",
+    "year": 1959,
+    "genre": "Romance",
+    "clue": "A songwriter and a decorator share a phone line and despise each other until he woos her under a false name."
+  },
+  {
+    "title": "The Philadelphia Story",
+    "year": 1940,
+    "genre": "Romance",
+    "clue": "A socialite's remarriage is complicated by her charming ex-husband and the reporter covering the wedding."
+  },
+  {
+    "title": "Notorious",
+    "year": 1946,
+    "genre": "Thriller",
+    "clue": "An American spy sends the daughter of a convicted Nazi to infiltrate a ring of German operatives in Brazil."
+  },
+  {
+    "title": "Double Indemnity",
+    "year": 1944,
+    "genre": "Thriller",
+    "clue": "An insurance man is seduced by a married woman into helping her murder her husband for the payout."
+  },
+  {
+    "title": "Dial M for Murder",
+    "year": 1954,
+    "genre": "Thriller",
+    "clue": "A tennis player arranges to have his unfaithful wife killed, then must improvise when the plan goes wrong."
+  },
+  {
+    "title": "Shadow of a Doubt",
+    "year": 1943,
+    "genre": "Thriller",
+    "clue": "A young woman begins to suspect her beloved visiting uncle is the serial killer police are searching for."
+  },
+  {
+    "title": "Strangers on a Train",
+    "year": 1951,
+    "genre": "Thriller",
+    "clue": "A charming sociopath proposes swapping murders with a tennis star so each has an alibi for the other's victim."
+  },
+  {
+    "title": "Rope",
+    "year": 1948,
+    "genre": "Thriller",
+    "clue": "Two men strangle a friend and hide his body in a trunk, then host a cocktail party over it."
+  },
+  {
+    "title": "The Man Who Knew Too Much",
+    "year": 1956,
+    "genre": "Thriller",
+    "clue": "An American couple on holiday witness an assassination and their son is kidnapped to ensure their silence."
+  },
+  {
+    "title": "Lifeboat",
+    "year": 1944,
+    "genre": "Thriller",
+    "clue": "Survivors of a U-boat attack share a tiny vessel with the German captain who sank their ship."
+  },
+  {
+    "title": "Gaslight",
+    "year": 1944,
+    "genre": "Thriller",
+    "clue": "A manipulative husband makes his wife doubt her sanity to conceal a murder he committed in their home."
+  },
+  {
+    "title": "The Night of the Hunter",
+    "year": 1955,
+    "genre": "Thriller",
+    "clue": "A self-styled preacher with love and hate tattooed on his hands pursues two children hiding stolen money."
+  },
+  {
+    "title": "The 39 Steps",
+    "year": 1935,
+    "genre": "Thriller",
+    "clue": "A Canadian tourist is mistaken for a spy in London and flees across Scotland handcuffed to a stranger."
+  },
+  {
+    "title": "North by Northwest",
+    "year": 1959,
+    "genre": "Thriller",
+    "clue": "A New York ad man is mistaken for a government agent and chased across America by spies who want him dead."
+  },
+  {
+    "title": "Diabolique",
+    "year": 1955,
+    "genre": "Thriller",
+    "clue": "A headmaster's wife and mistress drown him together, but his body vanishes from the school's swimming pool."
+  },
+  {
+    "title": "Peeping Tom",
+    "year": 1960,
+    "genre": "Thriller",
+    "clue": "A shy film focus-puller uses a camera rigged with a blade to record pure terror in his victims' eyes."
+  },
+  {
+    "title": "Charade",
+    "year": 1963,
+    "genre": "Mystery",
+    "clue": "A widow in Paris is pursued by several dangerous men all seeking money her late husband stole."
+  },
+  {
+    "title": "Laura",
+    "year": 1944,
+    "genre": "Mystery",
+    "clue": "A detective investigating a woman's murder becomes obsessed with her portrait, then she walks in alive."
+  },
+  {
+    "title": "The Third Man",
+    "year": 1949,
+    "genre": "Mystery",
+    "clue": "An American writer arrives in postwar Vienna to find his friend alive is a lie everyone insists on."
+  },
+  {
+    "title": "The Maltese Falcon",
+    "year": 1941,
+    "genre": "Mystery",
+    "clue": "A hard-boiled private eye is drawn into a deadly web surrounding a legendary jeweled statuette."
+  },
+  {
+    "title": "Witness for the Prosecution",
+    "year": 1957,
+    "genre": "Mystery",
+    "clue": "A famed barrister defends a man accused of murder while the most damaging testimony comes from his own wife."
+  },
+  {
+    "title": "The Trouble with Harry",
+    "year": 1955,
+    "genre": "Mystery",
+    "clue": "Several residents of a Vermont village each believe they are responsible for a corpse in the autumn leaves."
+  },
+  {
+    "title": "Rebecca",
+    "year": 1940,
+    "genre": "Mystery",
+    "clue": "A timid bride is haunted by the perfect reputation of her new husband's glamorous recently deceased wife."
+  },
+  {
+    "title": "The Big Sleep",
+    "year": 1946,
+    "genre": "Mystery",
+    "clue": "A private eye hired to handle a blackmail case uncovers multiple murders in a corrupt Los Angeles."
+  },
+  {
+    "title": "Out of the Past",
+    "year": 1947,
+    "genre": "Mystery",
+    "clue": "A retired private eye hiding as a gas station owner is tracked down by the gangster he once tried to betray."
+  },
+  {
+    "title": "Rashomon",
+    "year": 1950,
+    "genre": "Mystery",
+    "clue": "Four witnesses give irreconcilable accounts of a samurai's death and a woman's dishonor in a forest clearing."
+  },
+  {
+    "title": "Spellbound",
+    "year": 1945,
+    "genre": "Mystery",
+    "clue": "A psychiatrist falls for the new hospital director and discovers he may be an impostor concealing a murder."
+  },
+  {
+    "title": "Anatomy of a Murder",
+    "year": 1959,
+    "genre": "Mystery",
+    "clue": "A small-town Michigan lawyer defends an Army lieutenant who shot the man he claims violated his wife."
+  },
+  {
+    "title": "The Heiress",
+    "year": 1949,
+    "genre": "Drama",
+    "clue": "A plain wealthy woman is courted by a charming man her cold physician father insists is only after her money."
+  },
+  {
+    "title": "Limelight",
+    "year": 1952,
+    "genre": "Drama",
+    "clue": "An aging music-hall comedian past his prime rescues a suicidal young ballerina and helps restore her will."
+  },
+  {
+    "title": "Marty",
+    "year": 1955,
+    "genre": "Drama",
+    "clue": "A lonely Bronx butcher finally meets a plain shy woman his friends and family immediately disapprove of."
+  },
+  {
+    "title": "The Best Years of Our Lives",
+    "year": 1946,
+    "genre": "Drama",
+    "clue": "Three WWII veterans return home and each struggles to readjust to civilian life and the people waiting."
+  },
+  {
+    "title": "Gentlemans Agreement",
+    "year": 1947,
+    "genre": "Drama",
+    "clue": "A journalist poses as Jewish to expose prejudice and faces hostility closer to home than he expected."
+  },
+  {
+    "title": "The Grapes of Wrath",
+    "year": 1940,
+    "genre": "Drama",
+    "clue": "An Oklahoma family loses their farm in the Dust Bowl and drives west to California, finding exploitation."
+  },
+  {
+    "title": "How Green Was My Valley",
+    "year": 1941,
+    "genre": "Drama",
+    "clue": "An old Welsh man remembers his childhood in a mining village as poverty and tragedy slowly broke his family."
+  },
+  {
+    "title": "The Lost Weekend",
+    "year": 1945,
+    "genre": "Drama",
+    "clue": "A desperate alcoholic writer spends a binge-soaked few days in New York unable to stop drinking."
+  },
+  {
+    "title": "Inherit the Wind",
+    "year": 1960,
+    "genre": "Drama",
+    "clue": "Two rival lawyers face off in a sweltering courtroom over a teacher on trial for teaching evolution."
+  },
+  {
+    "title": "Judgment at Nuremberg",
+    "year": 1961,
+    "genre": "Drama",
+    "clue": "An American judge presides over the trial of four German jurists who served the Nazi regime."
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "year": 1962,
+    "genre": "Drama",
+    "clue": "An Alabama lawyer defends a Black man falsely accused of assault, seen through his young daughter's eyes."
+  },
+  {
+    "title": "The Defiant Ones",
+    "year": 1958,
+    "genre": "Drama",
+    "clue": "A Black man and a white man escape from a chain gang shackled together and must cooperate to survive."
+  },
+  {
+    "title": "Elmer Gantry",
+    "year": 1960,
+    "genre": "Drama",
+    "clue": "A fast-talking salesman joins a female evangelist's revival crusade and corrupts it from within."
+  },
+  {
+    "title": "Cat on a Hot Tin Roof",
+    "year": 1958,
+    "genre": "Drama",
+    "clue": "A Southern family gathers as the patriarch lies dying and old resentments and lies surface at the table."
+  },
+  {
+    "title": "A Streetcar Named Desire",
+    "year": 1951,
+    "genre": "Drama",
+    "clue": "A fading Southern belle arrives at her sister's cramped New Orleans flat and clashes with her brutish husband."
+  },
+  {
+    "title": "East of Eden",
+    "year": 1955,
+    "genre": "Drama",
+    "clue": "A California farmer's rebellious son competes for his father's love against his obedient, favored brother."
+  },
+  {
+    "title": "Rebel Without a Cause",
+    "year": 1955,
+    "genre": "Drama",
+    "clue": "A troubled teen struggles to fit in at a new school while his parents argue over how to raise him."
+  },
+  {
+    "title": "Seven Samurai",
+    "year": 1954,
+    "genre": "Drama",
+    "clue": "A desperate farming village recruits wandering warriors to defend their harvest against a bandit army."
+  },
+  {
+    "title": "Ikiru",
+    "year": 1952,
+    "genre": "Drama",
+    "clue": "A Tokyo bureaucrat learns he has terminal cancer and spends his remaining months building one small park."
+  },
+  {
+    "title": "The Bicycle Thief",
+    "year": 1948,
+    "genre": "Drama",
+    "clue": "A desperate Roman worker needs his stolen transport to keep his new job and searches the city with his son."
+  },
+  {
+    "title": "La Dolce Vita",
+    "year": 1960,
+    "genre": "Drama",
+    "clue": "A gossip journalist drifts through Rome's decadent celebrity society over a week, searching for meaning."
+  },
+  {
+    "title": "The 400 Blows",
+    "year": 1959,
+    "genre": "Drama",
+    "clue": "A neglected Paris boy drifts toward petty crime after being misunderstood at school and at home."
+  },
+  {
+    "title": "Spartacus",
+    "year": 1960,
+    "genre": "Drama",
+    "clue": "A slave gladiator leads a massive uprising against Rome, and the Senate sends its armies to crush them."
+  },
+  {
+    "title": "The Man Who Shot Liberty Valance",
+    "year": 1962,
+    "genre": "Western",
+    "clue": "A senator returns for a funeral and reveals who actually killed the outlaw who terrorized the frontier town."
+  },
+  {
+    "title": "The Ox-Bow Incident",
+    "year": 1943,
+    "genre": "Western",
+    "clue": "Two drifters are powerless to stop a vigilante mob from lynching three men suspected of cattle theft."
+  },
+  {
+    "title": "Red River",
+    "year": 1948,
+    "genre": "Western",
+    "clue": "A tyrannical cattleman drives a herd from Texas to Missouri but his adopted son leads a mutiny on the trail."
+  },
+  {
+    "title": "Apocalypse Now",
+    "year": 1979,
+    "genre": "War",
+    "clue": "A soldier travels upriver into Cambodia to kill a rogue colonel lost to madness."
+  },
+  {
+    "title": "Jaws",
+    "year": 1975,
+    "genre": "Thriller",
+    "clue": "A great white terrorizes a coastal town and three men set out to sea to stop it."
+  },
+  {
+    "title": "Rocky",
+    "year": 1976,
+    "genre": "Drama",
+    "clue": "A small-time boxer gets a once-in-a-lifetime shot at the heavyweight title."
+  },
+  {
+    "title": "Annie Hall",
+    "year": 1977,
+    "genre": "Romance",
+    "clue": "A comedian reflects on his failed love affair with a quirky woman in New York."
+  },
+  {
+    "title": "Chinatown",
+    "year": 1974,
+    "genre": "Mystery",
+    "clue": "A private eye probing adultery uncovers a vast water-rights conspiracy in Los Angeles."
+  },
+  {
+    "title": "Alien",
+    "year": 1979,
+    "genre": "Sci-Fi",
+    "clue": "A crew aboard a deep-space freighter is hunted by a terrifying creature they brought onboard."
+  },
+  {
+    "title": "The Deer Hunter",
+    "year": 1978,
+    "genre": "War",
+    "clue": "Three steelworkers captured in Vietnam are forced to play Russian roulette for their captors."
+  },
+  {
+    "title": "Kramer vs Kramer",
+    "year": 1979,
+    "genre": "Drama",
+    "clue": "A father must raise his son alone, then faces a brutal custody battle against his ex-wife."
+  },
+  {
+    "title": "Network",
+    "year": 1976,
+    "genre": "Drama",
+    "clue": "A TV anchorman threatens to die on air and becomes a ratings sensation for his studio."
+  },
+  {
+    "title": "All the Presidents Men",
+    "year": 1976,
+    "genre": "Thriller",
+    "clue": "Two reporters unravel a political scandal that reaches all the way to the White House."
+  },
+  {
+    "title": "Carrie",
+    "year": 1976,
+    "genre": "Horror",
+    "clue": "A bullied girl with telekinetic powers exacts devastating revenge at her high school prom."
+  },
+  {
+    "title": "Halloween",
+    "year": 1978,
+    "genre": "Horror",
+    "clue": "A masked killer escapes an asylum and returns home to stalk babysitters on a quiet street."
+  },
+  {
+    "title": "Saturday Night Fever",
+    "year": 1977,
+    "genre": "Drama",
+    "clue": "A Brooklyn paint-store clerk finds escape and identity on the disco dance floor."
+  },
+  {
+    "title": "Grease",
+    "year": 1978,
+    "genre": "Musical",
+    "clue": "Two summer sweethearts reunite at high school and navigate love, cliques, and car races."
+  },
+  {
+    "title": "A Clockwork Orange",
+    "year": 1971,
+    "genre": "Crime",
+    "clue": "A violent gang leader undergoes experimental aversion therapy to cure his brutality."
+  },
+  {
+    "title": "Blazing Saddles",
+    "year": 1974,
+    "genre": "Western",
+    "clue": "A Black sheriff is appointed to a corrupt frontier town in a plot to drive out its settlers."
+  },
+  {
+    "title": "Young Frankenstein",
+    "year": 1974,
+    "genre": "Comedy",
+    "clue": "A doctor inherits his grandfather's estate and attempts to revive a monster in Transylvania."
+  },
+  {
+    "title": "The Exorcist",
+    "year": 1973,
+    "genre": "Horror",
+    "clue": "A girl is possessed by a demonic force and two priests attempt a dangerous ritual to free her."
+  },
+  {
+    "title": "One Flew Over the Cuckoos Nest",
+    "year": 1975,
+    "genre": "Drama",
+    "clue": "A criminal fakes insanity to serve time in a mental ward and clashes with the head nurse."
+  },
+  {
+    "title": "Taxi Driver",
+    "year": 1976,
+    "genre": "Crime",
+    "clue": "An insomniac Vietnam vet drives a cab through the squalor of New York and plots a violent rescue."
+  },
+  {
+    "title": "Star Wars",
+    "year": 1977,
+    "genre": "Sci-Fi",
+    "clue": "A farm boy joins rebels to rescue a princess and destroy a planet-killing superweapon."
+  },
+  {
+    "title": "Close Encounters",
+    "year": 1977,
+    "genre": "Sci-Fi",
+    "clue": "An ordinary man grows obsessed with a remote mountain after seeing a UFO, and finally makes contact."
+  },
+  {
+    "title": "The Sting",
+    "year": 1973,
+    "genre": "Crime",
+    "clue": "Two con men devise an elaborate grift to fleece a powerful mob boss out of his fortune."
+  },
+  {
+    "title": "Dirty Harry",
+    "year": 1971,
+    "genre": "Crime",
+    "clue": "A maverick San Francisco cop pursues a taunting sniper who targets random victims across the city."
+  },
+  {
+    "title": "Patton",
+    "year": 1970,
+    "genre": "War",
+    "clue": "A brilliant, flamboyant U.S. general leads his forces across North Africa and into Europe."
+  },
+  {
+    "title": "The French Connection",
+    "year": 1971,
+    "genre": "Crime",
+    "clue": "A relentless detective hunts a major heroin shipment from Marseille entering New York."
+  },
+  {
+    "title": "Cabaret",
+    "year": 1972,
+    "genre": "Musical",
+    "clue": "An American singer performs at a decadent Berlin nightclub as the Nazis rise to power around her."
+  },
+  {
+    "title": "Deliverance",
+    "year": 1972,
+    "genre": "Thriller",
+    "clue": "A canoe trip down a Georgia river turns violent when four men encounter hostile mountain locals."
+  },
+  {
+    "title": "The Conversation",
+    "year": 1974,
+    "genre": "Thriller",
+    "clue": "A paranoid surveillance expert becomes convinced his recorded subjects are in danger of murder."
+  },
+  {
+    "title": "Serpico",
+    "year": 1973,
+    "genre": "Crime",
+    "clue": "An honest New York cop risks his life by exposing rampant corruption within his own department."
+  },
+  {
+    "title": "Badlands",
+    "year": 1973,
+    "genre": "Crime",
+    "clue": "A young woman follows her thrill-seeking boyfriend on a murder spree across the Midwest."
+  },
+  {
+    "title": "Mean Streets",
+    "year": 1973,
+    "genre": "Crime",
+    "clue": "A small-time hood in Little Italy struggles to protect his reckless friend from loan sharks."
+  },
+  {
+    "title": "Papillon",
+    "year": 1973,
+    "genre": "Adventure",
+    "clue": "A man wrongly convicted of murder attempts repeated escapes from a brutal French penal colony."
+  },
+  {
+    "title": "The Man Who Would Be King",
+    "year": 1975,
+    "genre": "Adventure",
+    "clue": "Two British ex-soldiers travel to a remote land and convince its people one of them is a god."
+  },
+  {
+    "title": "Barry Lyndon",
+    "year": 1975,
+    "genre": "Drama",
+    "clue": "An Irish rogue schemes and seduces his way up through 18th-century European aristocracy."
+  },
+  {
+    "title": "Nashville",
+    "year": 1975,
+    "genre": "Drama",
+    "clue": "Twenty-four characters converge on a country music festival during a presidential campaign."
+  },
+  {
+    "title": "Dog Day Afternoon",
+    "year": 1975,
+    "genre": "Crime",
+    "clue": "A desperate man robs a bank to fund his lover's surgery and triggers an all-day media circus."
+  },
+  {
+    "title": "The Godfather Part II",
+    "year": 1974,
+    "genre": "Crime",
+    "clue": "A crime lord's son consolidates power while flashbacks trace his immigrant father's brutal rise."
+  },
+  {
+    "title": "McCabe and Mrs Miller",
+    "year": 1971,
+    "genre": "Western",
+    "clue": "A gambler builds a brothel in a frontier town and faces a buyout offer backed by hired guns."
+  },
+  {
+    "title": "Straw Dogs",
+    "year": 1971,
+    "genre": "Thriller",
+    "clue": "A mild-mannered American turns violent defending his Cornish farmhouse from hostile locals."
+  },
+  {
+    "title": "Get Carter",
+    "year": 1971,
+    "genre": "Crime",
+    "clue": "A London gangster travels to Newcastle to investigate his brother's suspicious death."
+  },
+  {
+    "title": "The Last Picture Show",
+    "year": 1971,
+    "genre": "Drama",
+    "clue": "Teenagers in a dying Texas town face boredom, desire, and loss as the community crumbles around them."
+  },
+  {
+    "title": "Harold and Maude",
+    "year": 1971,
+    "genre": "Comedy",
+    "clue": "A death-obsessed young man finds life-affirming love with an eccentric 79-year-old woman."
+  },
+  {
+    "title": "Klute",
+    "year": 1971,
+    "genre": "Thriller",
+    "clue": "A detective probing a friend's disappearance grows close to a call girl who is also being stalked."
+  },
+  {
+    "title": "Five Easy Pieces",
+    "year": 1970,
+    "genre": "Drama",
+    "clue": "A dropout from a musical family drifts through blue-collar life before reluctantly returning home."
+  },
+  {
+    "title": "Little Big Man",
+    "year": 1970,
+    "genre": "Western",
+    "clue": "A 121-year-old man recounts his life among the Cheyenne and his survival at a famous battle."
+  },
+  {
+    "title": "Walkabout",
+    "year": 1971,
+    "genre": "Adventure",
+    "clue": "Two city children stranded in the Australian outback are guided to safety by an Aboriginal boy."
+  },
+  {
+    "title": "The Wicker Man",
+    "year": 1973,
+    "genre": "Horror",
+    "clue": "A devout Christian cop investigates a missing girl on a remote Scottish island full of pagan rites."
+  },
+  {
+    "title": "Don't Look Now",
+    "year": 1973,
+    "genre": "Horror",
+    "clue": "A grieving couple in Venice are stalked by a small figure in a red coat after their daughter drowned."
+  },
+  {
+    "title": "The Parallax View",
+    "year": 1974,
+    "genre": "Thriller",
+    "clue": "A journalist probes a secret corporation that recruits and trains political assassins."
+  },
+  {
+    "title": "Three Days of the Condor",
+    "year": 1975,
+    "genre": "Thriller",
+    "clue": "A CIA researcher returns from lunch to find his entire office murdered and must survive alone."
+  },
+  {
+    "title": "Marathon Man",
+    "year": 1976,
+    "genre": "Thriller",
+    "clue": "A graduate student is terrorized by a former Nazi war criminal who is seeking hidden diamonds."
+  },
+  {
+    "title": "Rollerball",
+    "year": 1975,
+    "genre": "Sci-Fi",
+    "clue": "A corporate-run future sport grows lethal when executives try to force a star player into retirement."
+  },
+  {
+    "title": "Soylent Green",
+    "year": 1973,
+    "genre": "Sci-Fi",
+    "clue": "A detective in an overpopulated future city discovers the shocking truth behind a miracle food."
+  },
+  {
+    "title": "Westworld",
+    "year": 1973,
+    "genre": "Sci-Fi",
+    "clue": "Robots in an adult theme resort malfunction and begin shooting the paying guests."
+  },
+  {
+    "title": "Logan's Run",
+    "year": 1976,
+    "genre": "Sci-Fi",
+    "clue": "In a domed future city, citizens are executed at age 30 and one enforcer dares to flee."
+  },
+  {
+    "title": "Silent Running",
+    "year": 1972,
+    "genre": "Sci-Fi",
+    "clue": "A botanist aboard a space freighter protects Earth's last forests after receiving orders to destroy them."
+  },
+  {
+    "title": "Willard",
+    "year": 1971,
+    "genre": "Horror",
+    "clue": "A lonely misfit trains an army of rats to do his bidding and punish those who wronged him."
+  },
+  {
+    "title": "Suspiria",
+    "year": 1977,
+    "genre": "Horror",
+    "clue": "An American ballet student at a German academy discovers it is run by a coven of witches."
+  },
+  {
+    "title": "The Hills Have Eyes",
+    "year": 1977,
+    "genre": "Horror",
+    "clue": "A family stranded in the Nevada desert is hunted by savage cannibals living in the surrounding terrain."
+  },
+  {
+    "title": "Phantasm",
+    "year": 1979,
+    "genre": "Horror",
+    "clue": "A boy suspects the local mortician is stealing corpses and turning them into lethal flying spheres."
+  },
+  {
+    "title": "Dawn of the Dead",
+    "year": 1978,
+    "genre": "Horror",
+    "clue": "Survivors of a zombie outbreak take refuge inside a Pennsylvania shopping mall."
+  },
+  {
+    "title": "Enter the Dragon",
+    "year": 1973,
+    "genre": "Action",
+    "clue": "A martial arts expert goes undercover at an island tournament to expose a drug lord."
+  },
+  {
+    "title": "The Warriors",
+    "year": 1979,
+    "genre": "Action",
+    "clue": "A New York gang must fight their way across the entire city after being framed for a murder."
+  },
+  {
+    "title": "Mad Max",
+    "year": 1979,
+    "genre": "Action",
+    "clue": "A cop in a crumbling future Australia hunts the biker gang that killed his family."
+  },
+  {
+    "title": "Smokey and the Bandit",
+    "year": 1977,
+    "genre": "Comedy",
+    "clue": "A bootlegger bets he can haul a truck of beer from Texas to Georgia while dodging a hot sheriff."
+  },
+  {
+    "title": "Animal House",
+    "year": 1978,
+    "genre": "Comedy",
+    "clue": "The rowdiest fraternity on campus wages war against uptight administrators at a 1960s college."
+  },
+  {
+    "title": "The Jerk",
+    "year": 1979,
+    "genre": "Comedy",
+    "clue": "An oblivious white man raised by a Black family heads to the city and stumbles into absurd fortune."
+  },
+  {
+    "title": "Silver Streak",
+    "year": 1976,
+    "genre": "Comedy",
+    "clue": "A publisher on a cross-country train witnesses a murder and teams with a thief to expose the killers."
+  },
+  {
+    "title": "Alice Doesnt Live Here Anymore",
+    "year": 1974,
+    "genre": "Drama",
+    "clue": "A widow packs her young son into a car and heads west pursuing her dream of becoming a singer."
+  },
+  {
+    "title": "Cries and Whispers",
+    "year": 1972,
+    "genre": "Drama",
+    "clue": "A dying woman's final days expose the cold emotional distance between her and her two sisters."
+  },
+  {
+    "title": "Amarcord",
+    "year": 1973,
+    "genre": "Comedy",
+    "clue": "A year of remembered life in a small Italian coastal town under the shadow of fascism."
+  },
+  {
+    "title": "Lenny",
+    "year": 1974,
+    "genre": "Drama",
+    "clue": "The turbulent life of an obscene stand-up comedian who fought censorship until his fatal overdose."
+  },
+  {
+    "title": "The Yakuza",
+    "year": 1974,
+    "genre": "Crime",
+    "clue": "An American goes to Japan to rescue a kidnapped girl and must navigate strict codes of organized crime."
+  },
+  {
+    "title": "Death Wish",
+    "year": 1974,
+    "genre": "Crime",
+    "clue": "A mild-mannered architect becomes a vigilante after muggers kill his wife and assault his daughter."
+  },
+  {
+    "title": "Scarecrow",
+    "year": 1973,
+    "genre": "Drama",
+    "clue": "Two drifters cross the country together heading toward a fresh start, one brooding and one sunny."
+  },
+  {
+    "title": "The Long Goodbye",
+    "year": 1973,
+    "genre": "Mystery",
+    "clue": "A laid-back Los Angeles private eye helps an old friend who is then accused of murdering his wife."
+  },
+  {
+    "title": "California Split",
+    "year": 1974,
+    "genre": "Drama",
+    "clue": "Two compulsive gamblers bond over casinos and the highs and crushing lows of betting everything."
+  },
+  {
+    "title": "Midnight Express",
+    "year": 1978,
+    "genre": "Drama",
+    "clue": "An American caught smuggling drugs in Turkey endures years of brutal imprisonment."
+  },
+  {
+    "title": "The Shootist",
+    "year": 1976,
+    "genre": "Western",
+    "clue": "A legendary gunfighter dying of cancer seeks a quiet end in a small Nevada border town."
+  },
+  {
+    "title": "Missouri Breaks",
+    "year": 1976,
+    "genre": "Western",
+    "clue": "A rancher hires a quirky regulator to hunt a gang of horse thieves on the Montana frontier."
+  },
+  {
+    "title": "Convoy",
+    "year": 1978,
+    "genre": "Action",
+    "clue": "A trucker leads a massive CB-radio caravan across state lines to defy a corrupt law officer."
+  },
+  {
+    "title": "Capricorn One",
+    "year": 1978,
+    "genre": "Thriller",
+    "clue": "Three astronauts are forced to fake a Mars landing and then must be silenced by the government."
+  },
+  {
+    "title": "The China Syndrome",
+    "year": 1979,
+    "genre": "Thriller",
+    "clue": "A TV reporter witnesses a near-meltdown at a nuclear plant and faces an industry-wide cover-up."
+  },
+  {
+    "title": "Hardcore",
+    "year": 1979,
+    "genre": "Thriller",
+    "clue": "A devout Midwest father searches the Los Angeles porn industry for his missing daughter."
+  },
+  {
+    "title": "Bound for Glory",
+    "year": 1976,
+    "genre": "Drama",
+    "clue": "A wandering musician rides the rails during the Dust Bowl and finds his voice speaking for migrants."
+  },
+  {
+    "title": "Buffalo Bill and the Indians",
+    "year": 1976,
+    "genre": "Western",
+    "clue": "A travelling circus showman reveals the gap between his mythic legend and the hollow reality behind it."
+  },
+  {
+    "title": "The Outlaw Josey Wales",
+    "year": 1976,
+    "genre": "Western",
+    "clue": "A Missouri farmer turned fugitive leads a band of misfits while evading Union soldiers after the war."
+  },
+  {
+    "title": "Bring Me the Head of Alfredo Garcia",
+    "year": 1974,
+    "genre": "Crime",
+    "clue": "A down-on-his-luck American in Mexico is hired to retrieve a severed bounty from a fugitive."
+  },
+  {
+    "title": "The Cassandra Crossing",
+    "year": 1976,
+    "genre": "Thriller",
+    "clue": "A train carries plague-infected passengers toward a condemned bridge with no way to stop it."
+  },
+  {
+    "title": "Rollercoaster",
+    "year": 1977,
+    "genre": "Thriller",
+    "clue": "A safety inspector hunts a bomber demanding money or he will destroy another amusement ride."
+  },
+  {
+    "title": "The Fury",
+    "year": 1978,
+    "genre": "Thriller",
+    "clue": "A government agent searches for his son, a psychic teen kidnapped by a secret program."
+  },
+  {
+    "title": "Electra Glide in Blue",
+    "year": 1973,
+    "genre": "Crime",
+    "clue": "A short motorcycle cop in Arizona dreams of becoming a detective while probing a suspicious death."
+  },
+  {
+    "title": "Thieves Like Us",
+    "year": 1974,
+    "genre": "Crime",
+    "clue": "Three Depression-era bank robbers go on the run across Mississippi, one falling for a young woman."
+  },
+  {
+    "title": "The Sugarland Express",
+    "year": 1974,
+    "genre": "Drama",
+    "clue": "A young mother busts her husband from custody and leads police on a cross-Texas chase for their son."
+  },
+  {
+    "title": "Shampoo",
+    "year": 1975,
+    "genre": "Comedy",
+    "clue": "A Los Angeles hairdresser juggles several romantic affairs in a single chaotic day before an election."
+  },
+  {
+    "title": "Scenes from a Marriage",
+    "year": 1974,
+    "genre": "Drama",
+    "clue": "Six episodes trace the slow disintegration of a seemingly happy Swedish couple's relationship."
+  },
+  {
+    "title": "Stardust Memories",
+    "year": 1980,
+    "genre": "Comedy",
+    "clue": "A celebrated filmmaker reflects on fame, old relationships, and his art during a fan retrospective."
+  },
+  {
+    "title": "Phase IV",
+    "year": 1974,
+    "genre": "Sci-Fi",
+    "clue": "Mutant ants in an Arizona desert develop a collective intelligence and wage war on two scientists."
+  },
+  {
+    "title": "Moonraker",
+    "year": 1979,
+    "genre": "Action",
+    "clue": "A British spy investigates a stolen space vessel and uncovers a plan to annihilate all of humanity."
+  },
+  {
+    "title": "Escape to Athena",
+    "year": 1979,
+    "genre": "Action",
+    "clue": "Prisoners of war team with a local resistance to steal Nazi-looted treasure from a Greek island."
+  },
+  {
+    "title": "Billy Jack",
+    "year": 1971,
+    "genre": "Action",
+    "clue": "A half-Native American Green Beret defends a peace school in Arizona from violent townspeople."
+  },
+  {
+    "title": "Vanishing Point",
+    "year": 1971,
+    "genre": "Action",
+    "clue": "A car delivery driver bets he can drive from Denver to San Francisco in under fifteen hours."
+  },
+  {
+    "title": "Omega Man",
+    "year": 1971,
+    "genre": "Sci-Fi",
+    "clue": "The lone survivor of a biological war fights off a cult of plague-ravaged mutants by night."
+  },
+  {
+    "title": "The Taking of Pelham One Two Three",
+    "year": 1974,
+    "genre": "Crime",
+    "clue": "Four men hijack a New York subway car and demand a ransom in one hour or passengers will die."
+  },
+  {
+    "title": "Lolly-Madonna XXX",
+    "year": 1973,
+    "genre": "Drama",
+    "clue": "A feud between two Appalachian families explodes into deadly violence over a strip of farmland."
+  },
+  {
+    "title": "The Driver",
+    "year": 1978,
+    "genre": "Crime",
+    "clue": "A silent getaway wheelman matches wits with an obsessive detective who wants to catch him in the act."
+  },
+  {
+    "title": "Death Race 2000",
+    "year": 1975,
+    "genre": "Action",
+    "clue": "In a dystopian future, racers earn points by running over pedestrians in a cross-country rally."
+  },
+  {
+    "title": "Bugsy Malone",
+    "year": 1976,
+    "genre": "Musical",
+    "clue": "Children portray 1920s gangsters in a gun-free mob story where splurge guns fire whipped cream."
+  },
+  {
+    "title": "Raiders of the Lost Ark",
+    "year": 1981,
+    "genre": "Adventure",
+    "clue": "An archaeologist races Nazis to find a biblical weapon of divine wrath."
+  },
+  {
+    "title": "E.T. the Extra-Terrestrial",
+    "year": 1982,
+    "genre": "Sci-Fi",
+    "clue": "A boy befriends a stranded alien and helps him get home before agents close in."
+  },
+  {
+    "title": "Ghostbusters",
+    "year": 1984,
+    "genre": "Comedy",
+    "clue": "Three scientists start a NYC ghost removal business and face a god of destruction."
+  },
+  {
+    "title": "Beverly Hills Cop",
+    "year": 1984,
+    "genre": "Action",
+    "clue": "A Detroit detective goes to California to solve his friend's murder his own way."
+  },
+  {
+    "title": "Die Hard",
+    "year": 1988,
+    "genre": "Action",
+    "clue": "An off-duty cop battles a group of thieves who've seized a Los Angeles tower."
+  },
+  {
+    "title": "Top Gun",
+    "year": 1986,
+    "genre": "Action",
+    "clue": "A cocky Navy pilot competes at an elite combat school and falls for his instructor."
+  },
+  {
+    "title": "The Terminator",
+    "year": 1984,
+    "genre": "Sci-Fi",
+    "clue": "A killing machine is sent from the future to erase the mother of a resistance leader."
+  },
+  {
+    "title": "Aliens",
+    "year": 1986,
+    "genre": "Sci-Fi",
+    "clue": "A sole survivor returns to a hostile moon with marines to face a colony of creatures."
+  },
+  {
+    "title": "Predator",
+    "year": 1987,
+    "genre": "Action",
+    "clue": "An elite military squad in a jungle is hunted by an unseen extraterrestrial warrior."
+  },
+  {
+    "title": "RoboCop",
+    "year": 1987,
+    "genre": "Action",
+    "clue": "A slain Detroit officer is resurrected as a cyborg lawman in a crime-ridden city."
+  },
+  {
+    "title": "Blade Runner",
+    "year": 1982,
+    "genre": "Sci-Fi",
+    "clue": "A cop in a rain-soaked future city hunts down rogue synthetic humans."
+  },
+  {
+    "title": "Ferris Buellers Day Off",
+    "year": 1986,
+    "genre": "Comedy",
+    "clue": "A teen cons his way out of school for one epic day in Chicago with his friends."
+  },
+  {
+    "title": "The Breakfast Club",
+    "year": 1985,
+    "genre": "Drama",
+    "clue": "Five students from rival social groups bond during a Saturday detention session."
+  },
+  {
+    "title": "Sixteen Candles",
+    "year": 1984,
+    "genre": "Comedy",
+    "clue": "A girl's whole family forgets her birthday while she pines for the most popular boy."
+  },
+  {
+    "title": "Pretty in Pink",
+    "year": 1986,
+    "genre": "Romance",
+    "clue": "A working-class girl falls for a rich boy but must navigate the social divide."
+  },
+  {
+    "title": "When Harry Met Sally",
+    "year": 1989,
+    "genre": "Romance",
+    "clue": "Two people debate whether men and women can be friends as they slowly fall in love."
+  },
+  {
+    "title": "Dirty Dancing",
+    "year": 1987,
+    "genre": "Romance",
+    "clue": "A sheltered girl at a summer resort falls for the resort's passionate dance instructor."
+  },
+  {
+    "title": "Rain Man",
+    "year": 1988,
+    "genre": "Drama",
+    "clue": "A self-centered man discovers his brother is an autistic savant and takes him on a road trip."
+  },
+  {
+    "title": "Platoon",
+    "year": 1986,
+    "genre": "War",
+    "clue": "A young volunteer in Vietnam is torn between two sergeants representing good and evil."
+  },
+  {
+    "title": "Full Metal Jacket",
+    "year": 1987,
+    "genre": "War",
+    "clue": "Marines survive brutal boot camp then face the chaos of urban combat in Vietnam."
+  },
+  {
+    "title": "Indiana Jones and the Temple of Doom",
+    "year": 1984,
+    "genre": "Adventure",
+    "clue": "An archaeologist rescues enslaved children from a cult stealing sacred stones."
+  },
+  {
+    "title": "The Empire Strikes Back",
+    "year": 1980,
+    "genre": "Sci-Fi",
+    "clue": "A rebel hero trains with a wise hermit while his friends are pursued by an evil lord."
+  },
+  {
+    "title": "Return of the Jedi",
+    "year": 1983,
+    "genre": "Sci-Fi",
+    "clue": "Rebels team with furry forest creatures to destroy a second superweapon and redeem a villain."
+  },
+  {
+    "title": "Gremlins",
+    "year": 1984,
+    "genre": "Horror",
+    "clue": "A cute pet spawns a horde of vicious creatures that terrorize a small Christmas town."
+  },
+  {
+    "title": "Poltergeist",
+    "year": 1982,
+    "genre": "Horror",
+    "clue": "Suburban ghosts abduct a family's young daughter through their television set."
+  },
+  {
+    "title": "A Nightmare on Elm Street",
+    "year": 1984,
+    "genre": "Horror",
+    "clue": "A scarred killer with bladed gloves murders teens inside their own dreams."
+  },
+  {
+    "title": "Friday the 13th",
+    "year": 1980,
+    "genre": "Horror",
+    "clue": "Counselors at a reopened summer camp are picked off one by one by a hidden killer."
+  },
+  {
+    "title": "The Shining",
+    "year": 1980,
+    "genre": "Horror",
+    "clue": "A writer slowly goes mad while isolated as off-season caretaker of a haunted hotel."
+  },
+  {
+    "title": "Scarface",
+    "year": 1983,
+    "genre": "Crime",
+    "clue": "A Cuban refugee claws his way to the top of Miami's drug empire then implodes."
+  },
+  {
+    "title": "Raging Bull",
+    "year": 1980,
+    "genre": "Drama",
+    "clue": "A self-destructive boxer's jealousy and rage ruin his career and his family."
+  },
+  {
+    "title": "Tootsie",
+    "year": 1982,
+    "genre": "Comedy",
+    "clue": "An unemployed actor lands a soap opera role by disguising himself as a woman."
+  },
+  {
+    "title": "9 to 5",
+    "year": 1980,
+    "genre": "Comedy",
+    "clue": "Three office workers kidnap their insufferable boss and run the company without him."
+  },
+  {
+    "title": "Arthur",
+    "year": 1981,
+    "genre": "Comedy",
+    "clue": "A drunken billionaire must choose between an arranged match and the woman he truly loves."
+  },
+  {
+    "title": "Trading Places",
+    "year": 1983,
+    "genre": "Comedy",
+    "clue": "Two scheming brothers bet on swapping the lives of a street hustler and an executive."
+  },
+  {
+    "title": "Fletch",
+    "year": 1985,
+    "genre": "Comedy",
+    "clue": "A wise-cracking reporter goes undercover and uncovers a drug-running scheme."
+  },
+  {
+    "title": "Roxanne",
+    "year": 1987,
+    "genre": "Romance",
+    "clue": "A large-nosed fire chief writes love letters for a shy colleague to woo the woman he loves."
+  },
+  {
+    "title": "The Princess Bride",
+    "year": 1987,
+    "genre": "Adventure",
+    "clue": "A farmhand crosses seas and swords to rescue the woman he loves from a forced marriage."
+  },
+  {
+    "title": "Willow",
+    "year": 1988,
+    "genre": "Fantasy",
+    "clue": "A small farmer is tasked with protecting a special baby prophesied to overthrow an evil queen."
+  },
+  {
+    "title": "Labyrinth",
+    "year": 1986,
+    "genre": "Fantasy",
+    "clue": "A teen must navigate a magical maze ruled by a goblin king to rescue her baby brother."
+  },
+  {
+    "title": "The Dark Crystal",
+    "year": 1982,
+    "genre": "Fantasy",
+    "clue": "Two elfin creatures quest to restore a shard to a broken gem and heal their world."
+  },
+  {
+    "title": "Legend",
+    "year": 1985,
+    "genre": "Fantasy",
+    "clue": "A forest boy must stop a Lord of Darkness from plunging the world into eternal night."
+  },
+  {
+    "title": "Conan the Barbarian",
+    "year": 1982,
+    "genre": "Adventure",
+    "clue": "An enslaved warrior trains into a mighty fighter to avenge his parents' murder by a cult."
+  },
+  {
+    "title": "Flash Gordon",
+    "year": 1980,
+    "genre": "Sci-Fi",
+    "clue": "A football hero is hurled into space and must save Earth from an intergalactic tyrant."
+  },
+  {
+    "title": "Excalibur",
+    "year": 1981,
+    "genre": "Fantasy",
+    "clue": "A young man pulls a sword from stone and rises to unite a fractured kingdom as its king."
+  },
+  {
+    "title": "Highlander",
+    "year": 1986,
+    "genre": "Fantasy",
+    "clue": "An immortal swordsman across centuries battles his kind until only one can remain."
+  },
+  {
+    "title": "Big",
+    "year": 1988,
+    "genre": "Comedy",
+    "clue": "A twelve-year-old boy wakes in an adult body and lands a job at a toy company."
+  },
+  {
+    "title": "Beetlejuice",
+    "year": 1988,
+    "genre": "Comedy",
+    "clue": "Two gentle ghosts hire a crude demon to scare the obnoxious new owners from their home."
+  },
+  {
+    "title": "Coming to America",
+    "year": 1988,
+    "genre": "Comedy",
+    "clue": "An African prince travels to New York City to find a bride he can truly love."
+  },
+  {
+    "title": "Bull Durham",
+    "year": 1988,
+    "genre": "Romance",
+    "clue": "A veteran catcher mentors a wild young pitcher while both vie for a baseball groupie's heart."
+  },
+  {
+    "title": "Stand by Me",
+    "year": 1986,
+    "genre": "Drama",
+    "clue": "Four boys trek through woods to find a dead body and discover something about themselves."
+  },
+  {
+    "title": "The Color Purple",
+    "year": 1985,
+    "genre": "Drama",
+    "clue": "An abused Black woman in the American South finds strength and sisterhood over decades."
+  },
+  {
+    "title": "Places in the Heart",
+    "year": 1984,
+    "genre": "Drama",
+    "clue": "A widow in Depression-era Texas fights to save her farm with help from an unlikely pair."
+  },
+  {
+    "title": "Terms of Endearment",
+    "year": 1983,
+    "genre": "Drama",
+    "clue": "A mother and daughter navigate their complex bond through love, loss, and illness."
+  },
+  {
+    "title": "On Golden Pond",
+    "year": 1981,
+    "genre": "Drama",
+    "clue": "An aging professor and his wife spend a summer at their lake cottage reconnecting with family."
+  },
+  {
+    "title": "Ordinary People",
+    "year": 1980,
+    "genre": "Drama",
+    "clue": "A family unravels after a son's death as the surviving boy struggles with guilt."
+  },
+  {
+    "title": "Gandhi",
+    "year": 1982,
+    "genre": "Drama",
+    "clue": "A lawyer becomes the leader of a nonviolent movement to free India from British rule."
+  },
+  {
+    "title": "Chariots of Fire",
+    "year": 1981,
+    "genre": "Drama",
+    "clue": "Two British runners, one driven by faith and one by pride, compete at the 1924 Olympics."
+  },
+  {
+    "title": "Amadeus",
+    "year": 1984,
+    "genre": "Drama",
+    "clue": "A court composer's obsessive envy of a divinely gifted rival consumes his entire life."
+  },
+  {
+    "title": "Out of Africa",
+    "year": 1985,
+    "genre": "Romance",
+    "clue": "A Danish woman runs a coffee farm in Kenya and falls for a free-spirited big-game hunter."
+  },
+  {
+    "title": "The Killing Fields",
+    "year": 1984,
+    "genre": "Drama",
+    "clue": "A journalist and his local colleague try to survive the Khmer Rouge's takeover of Cambodia."
+  },
+  {
+    "title": "Witness",
+    "year": 1985,
+    "genre": "Thriller",
+    "clue": "A detective hiding with Amish witnesses a boy who saw a murder must keep them all safe."
+  },
+  {
+    "title": "Misery",
+    "year": 1990,
+    "genre": "Thriller",
+    "clue": "A novelist is rescued by his self-proclaimed biggest fan who then holds him captive."
+  },
+  {
+    "title": "Blue Velvet",
+    "year": 1986,
+    "genre": "Mystery",
+    "clue": "A curious young man finds a severed ear in a field and uncovers a corrupt suburban underworld."
+  },
+  {
+    "title": "Blood Simple",
+    "year": 1984,
+    "genre": "Thriller",
+    "clue": "A Texas bar owner hires a private eye to kill his wife and her lover, with fatal consequences."
+  },
+  {
+    "title": "Dangerous Liaisons",
+    "year": 1988,
+    "genre": "Drama",
+    "clue": "Two manipulative French aristocrats scheme and seduce, destroying everyone in their path."
+  },
+  {
+    "title": "Empire of the Sun",
+    "year": 1987,
+    "genre": "Drama",
+    "clue": "A British boy separated from his parents survives alone in a Japanese POW camp in China."
+  },
+  {
+    "title": "The Last Emperor",
+    "year": 1987,
+    "genre": "Drama",
+    "clue": "China's final imperial ruler rises and falls from the Forbidden City to a prison cell."
+  },
+  {
+    "title": "Cinema Paradiso",
+    "year": 1988,
+    "genre": "Drama",
+    "clue": "A filmmaker recalls his boyhood friendship with a projectionist in a Sicilian village screening room."
+  },
+  {
+    "title": "Das Boot",
+    "year": 1981,
+    "genre": "War",
+    "clue": "A German submarine crew endures months of terror and tedium on a patrol in the Atlantic."
+  },
+  {
+    "title": "Escape from New York",
+    "year": 1981,
+    "genre": "Action",
+    "clue": "A convicted criminal is sent into a walled Manhattan prison island to rescue the President."
+  },
+  {
+    "title": "Mad Max 2",
+    "year": 1981,
+    "genre": "Action",
+    "clue": "A lone drifter defends a desert fuel community from a vicious biker gang in a ruined world."
+  },
+  {
+    "title": "First Blood",
+    "year": 1982,
+    "genre": "Action",
+    "clue": "A decorated veteran is pushed too far by a small-town sheriff and wages a one-man war."
+  },
+  {
+    "title": "Commando",
+    "year": 1985,
+    "genre": "Action",
+    "clue": "A retired special forces soldier tears through an army to rescue his kidnapped daughter."
+  },
+  {
+    "title": "Lethal Weapon",
+    "year": 1987,
+    "genre": "Action",
+    "clue": "A suicidal detective is paired with a family man cop to bust a drug-smuggling operation."
+  },
+  {
+    "title": "48 Hrs",
+    "year": 1982,
+    "genre": "Action",
+    "clue": "A cop borrows a convict for two days to track a killer loose on the streets of San Francisco."
+  },
+  {
+    "title": "Running Scared",
+    "year": 1986,
+    "genre": "Action",
+    "clue": "Two Chicago detectives plan to retire to Florida but need one last case to close first."
+  },
+  {
+    "title": "Cobra",
+    "year": 1986,
+    "genre": "Action",
+    "clue": "A renegade cop protects a model who witnessed a cult of killers committing a murder."
+  },
+  {
+    "title": "Total Recall",
+    "year": 1990,
+    "genre": "Sci-Fi",
+    "clue": "A man plagued by Mars dreams buys a memory implant and discovers he may be a secret agent."
+  },
+  {
+    "title": "They Live",
+    "year": 1988,
+    "genre": "Sci-Fi",
+    "clue": "A drifter finds sunglasses that reveal aliens have secretly enslaved all of humanity."
+  },
+  {
+    "title": "The Fly",
+    "year": 1986,
+    "genre": "Horror",
+    "clue": "A scientist's teleportation experiment goes horribly wrong when an insect enters the pod."
+  },
+  {
+    "title": "Christine",
+    "year": 1983,
+    "genre": "Horror",
+    "clue": "A nerdy teen is consumed and transformed by a possessive vintage car with a murderous will."
+  },
+  {
+    "title": "Cujo",
+    "year": 1983,
+    "genre": "Horror",
+    "clue": "A mother and son are trapped in a broken-down car by a rabid Saint Bernard dog."
+  },
+  {
+    "title": "Pet Sematary",
+    "year": 1989,
+    "genre": "Horror",
+    "clue": "A family discovers a burial ground that brings the dead back, but not as they once were."
+  },
+  {
+    "title": "The Howling",
+    "year": 1981,
+    "genre": "Horror",
+    "clue": "A traumatized reporter retreats to a woodland resort that harbors a colony of werewolves."
+  },
+  {
+    "title": "An American Werewolf in London",
+    "year": 1981,
+    "genre": "Horror",
+    "clue": "A tourist bitten on the English moors transforms into a beast under the full moon."
+  },
+  {
+    "title": "Videodrome",
+    "year": 1983,
+    "genre": "Sci-Fi",
+    "clue": "A cable TV exec becomes obsessed with a broadcast that causes violent hallucinations."
+  },
+  {
+    "title": "Repo Man",
+    "year": 1984,
+    "genre": "Sci-Fi",
+    "clue": "A punk kid joins a repossession crew and gets tangled in a government chase for a strange car."
+  },
+  {
+    "title": "Brazil",
+    "year": 1985,
+    "genre": "Sci-Fi",
+    "clue": "A daydreaming bureaucrat in a retro-futurist dystopia tries to escape state control."
+  },
+  {
+    "title": "The Thing",
+    "year": 1982,
+    "genre": "Horror",
+    "clue": "A research crew in Antarctica is infiltrated by a shape-shifting alien organism."
+  },
+  {
+    "title": "Poltergeist II The Other Side",
+    "year": 1986,
+    "genre": "Horror",
+    "clue": "A family is again terrorized by an evil preacher spirit that wants their daughter's soul."
+  },
+  {
+    "title": "Heathers",
+    "year": 1988,
+    "genre": "Comedy",
+    "clue": "A popular teen and her nihilistic boyfriend begin staging classmates' deaths as suicides."
+  },
+  {
+    "title": "Say Anything",
+    "year": 1989,
+    "genre": "Romance",
+    "clue": "An aimless kickboxer pursues a brilliant valedictorian over her protective father's objections."
+  },
+  {
+    "title": "Some Kind of Wonderful",
+    "year": 1987,
+    "genre": "Romance",
+    "clue": "A teen boy chases a popular girl without noticing his tomboy best friend is in love with him."
+  },
+  {
+    "title": "Less Than Zero",
+    "year": 1987,
+    "genre": "Drama",
+    "clue": "A college student returns home to find his best friend deep in drugs and debt to a dealer."
+  },
+  {
+    "title": "St Elmos Fire",
+    "year": 1985,
+    "genre": "Drama",
+    "clue": "Seven college graduates struggle to find their place in the adult world they once imagined."
+  },
+  {
+    "title": "About Last Night",
+    "year": 1986,
+    "genre": "Romance",
+    "clue": "Two Chicago singles fall into a real relationship after beginning with a brief one-time fling."
+  },
+  {
+    "title": "Working Girl",
+    "year": 1988,
+    "genre": "Comedy",
+    "clue": "A secretary uses her boss's absence to pitch a deal and prove her own worth on Wall Street."
+  },
+  {
+    "title": "Wall Street",
+    "year": 1987,
+    "genre": "Drama",
+    "clue": "An ambitious broker is seduced by a corporate raider's mantra that greed is good."
+  },
+  {
+    "title": "The Untouchables",
+    "year": 1987,
+    "genre": "Crime",
+    "clue": "A federal agent assembles a small honest squad to bring down a Chicago bootleg kingpin."
+  },
+  {
+    "title": "Mississippi Burning",
+    "year": 1988,
+    "genre": "Drama",
+    "clue": "Two FBI agents with opposing styles investigate the disappearance of civil rights workers."
+  },
+  {
+    "title": "Glory",
+    "year": 1989,
+    "genre": "War",
+    "clue": "A young colonel leads one of the first Black infantry regiments in the American Civil War."
+  },
+  {
+    "title": "Born on the Fourth of July",
+    "year": 1989,
+    "genre": "Drama",
+    "clue": "A patriotic Marine returns paralyzed from Vietnam and becomes a vocal anti-war protester."
+  },
+  {
+    "title": "JFK",
+    "year": 1991,
+    "genre": "Drama",
+    "clue": "A New Orleans DA obsessively investigates whether a conspiracy was behind a president's murder."
+  },
+  {
+    "title": "Dead Poets Society",
+    "year": 1989,
+    "genre": "Drama",
+    "clue": "An unconventional English teacher at a boys' prep school inspires students to seize the day."
+  },
+  {
+    "title": "Dangerous Minds",
+    "year": 1995,
+    "genre": "Drama",
+    "clue": "A former Marine teaches poetry to tough inner-city students who slowly open up to her."
+  },
+  {
+    "title": "Field of Dreams",
+    "year": 1989,
+    "genre": "Fantasy",
+    "clue": "An Iowa farmer hears a voice telling him to build a baseball diamond for ghost players."
+  },
+  {
+    "title": "The Natural",
+    "year": 1984,
+    "genre": "Drama",
+    "clue": "A mysterious older ballplayer appears from nowhere to lead a struggling team to glory."
+  },
+  {
+    "title": "Major League",
+    "year": 1989,
+    "genre": "Comedy",
+    "clue": "A new team owner tries to field the worst roster possible so she can move the franchise."
+  },
+  {
+    "title": "Clue",
+    "year": 1985,
+    "genre": "Comedy",
+    "clue": "Six dinner guests must figure out who among them murdered the blackmailing host in a mansion."
+  },
+  {
+    "title": "Weekend at Bernies",
+    "year": 1989,
+    "genre": "Comedy",
+    "clue": "Two employees prop up their dead boss for two days to avoid being blamed for his murder."
+  },
+  {
+    "title": "Vacation",
+    "year": 1983,
+    "genre": "Comedy",
+    "clue": "A hapless father drags his family on a disastrous cross-country road trip to a theme park."
+  },
+  {
+    "title": "National Lampoons Christmas",
+    "year": 1989,
+    "genre": "Comedy",
+    "clue": "A father's obsession with hosting the perfect family holiday leads to spectacular chaos."
+  },
+  {
+    "title": "Spaceballs",
+    "year": 1987,
+    "genre": "Comedy",
+    "clue": "A mercenary and his giant dog help a princess escape an evil empire obsessed with air."
+  },
+  {
+    "title": "Schindler's List",
+    "year": 1993,
+    "genre": "Drama",
+    "clue": "A German factory owner saves over a thousand Jewish workers from Nazi death camps."
+  },
+  {
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "genre": "War",
+    "clue": "After D-Day, a squad ventures deep into France to bring one surviving paratrooper home alive."
+  },
+  {
+    "title": "The Green Mile",
+    "year": 1999,
+    "genre": "Drama",
+    "clue": "A death row officer befriends a gentle giant who possesses a mysterious gift for healing."
+  },
+  {
+    "title": "American Beauty",
+    "year": 1999,
+    "genre": "Drama",
+    "clue": "A suburban father's midlife unravelling exposes the rot hiding beneath a perfect facade."
+  },
+  {
+    "title": "Philadelphia",
+    "year": 1993,
+    "genre": "Drama",
+    "clue": "A lawyer dismissed after his illness is revealed sues his firm using a rival attorney's help."
+  },
+  {
+    "title": "Good Will Hunting",
+    "year": 1997,
+    "genre": "Drama",
+    "clue": "A Boston janitor hides genius-level maths ability until a therapist slowly earns his trust."
+  },
+  {
+    "title": "Jerry Maguire",
+    "year": 1996,
+    "genre": "Drama",
+    "clue": "A sports agent gets fired, keeps one client, and slowly learns what integrity actually costs."
+  },
+  {
+    "title": "As Good as It Gets",
+    "year": 1997,
+    "genre": "Drama",
+    "clue": "An obsessive-compulsive novelist gradually softens by befriending a waitress and her sick son."
+  },
+  {
+    "title": "Pleasantville",
+    "year": 1998,
+    "genre": "Drama",
+    "clue": "Two teenagers land inside a 1950s black-and-white TV series that slowly begins gaining colour."
+  },
+  {
+    "title": "The Truman Show",
+    "year": 1998,
+    "genre": "Drama",
+    "clue": "A man gradually realizes his entire life has been a continuously broadcast live television programme."
+  },
+  {
+    "title": "Dead Man Walking",
+    "year": 1995,
+    "genre": "Drama",
+    "clue": "A nun becomes spiritual adviser to a convicted killer who awaits execution on death row."
+  },
+  {
+    "title": "The English Patient",
+    "year": 1996,
+    "genre": "Drama",
+    "clue": "A burned man's identity and his wartime affair are gradually revealed through a nurse's care."
+  },
+  {
+    "title": "The Ice Storm",
+    "year": 1997,
+    "genre": "Drama",
+    "clue": "Two Connecticut families unravel during a 1973 Thanksgiving weekend of swinging and storms."
+  },
+  {
+    "title": "Legends of the Fall",
+    "year": 1994,
+    "genre": "Drama",
+    "clue": "Three brothers and their father are torn apart by war, love, and betrayal on a Montana ranch."
+  },
+  {
+    "title": "The Remains of the Day",
+    "year": 1993,
+    "genre": "Drama",
+    "clue": "An English butler's rigid loyalty to duty costs him love and any claim to moral courage."
+  },
+  {
+    "title": "Amistad",
+    "year": 1997,
+    "genre": "Drama",
+    "clue": "Captive Africans seize a slave ship; their fate is debated all the way to the Supreme Court."
+  },
+  {
+    "title": "Nixon",
+    "year": 1995,
+    "genre": "Drama",
+    "clue": "A brooding portrait traces one president's rise from modest origins to Watergate's disgrace."
+  },
+  {
+    "title": "Goodfellas",
+    "year": 1990,
+    "genre": "Crime",
+    "clue": "A kid from Brooklyn rises through mob ranks and eventually testifies as a government witness."
+  },
+  {
+    "title": "Heat",
+    "year": 1995,
+    "genre": "Crime",
+    "clue": "A meticulous bank robber and the obsessive detective hunting him finally sit face to face."
+  },
+  {
+    "title": "Se7en",
+    "year": 1995,
+    "genre": "Crime",
+    "clue": "Two detectives pursue a methodical killer who chooses victims to represent the deadly sins."
+  },
+  {
+    "title": "L.A. Confidential",
+    "year": 1997,
+    "genre": "Crime",
+    "clue": "Three corrupt 1950s cops untangle a scandal stretching from tabloids all the way to city hall."
+  },
+  {
+    "title": "Fargo",
+    "year": 1996,
+    "genre": "Crime",
+    "clue": "A car salesman hires two bumbling crooks to kidnap his wife; a pregnant cop investigates."
+  },
+  {
+    "title": "The Usual Suspects",
+    "year": 1995,
+    "genre": "Crime",
+    "clue": "A crippled small-time crook recounts a heist orchestrated by a legendary criminal mastermind."
+  },
+  {
+    "title": "Casino",
+    "year": 1995,
+    "genre": "Crime",
+    "clue": "A gambling expert runs a Vegas operation until mob greed and a volatile wife destroy everything."
+  },
+  {
+    "title": "Boyz n the Hood",
+    "year": 1991,
+    "genre": "Crime",
+    "clue": "Three friends navigate violence and pressure in South Central Los Angeles trying to escape."
+  },
+  {
+    "title": "Reservoir Dogs",
+    "year": 1992,
+    "genre": "Crime",
+    "clue": "A jewellery heist goes wrong; surviving robbers frantically try to identify the police informant."
+  },
+  {
+    "title": "Donnie Brasco",
+    "year": 1997,
+    "genre": "Crime",
+    "clue": "An FBI agent goes so deep undercover inside the mob he nearly loses himself completely."
+  },
+  {
+    "title": "Get Shorty",
+    "year": 1995,
+    "genre": "Crime",
+    "clue": "A loan shark heads to Hollywood and finds the movie business just as crooked as his old job."
+  },
+  {
+    "title": "A Simple Plan",
+    "year": 1998,
+    "genre": "Crime",
+    "clue": "Three men find a bag of cash in a crashed plane and slowly destroy each other keeping it secret."
+  },
+  {
+    "title": "Miller's Crossing",
+    "year": 1990,
+    "genre": "Crime",
+    "clue": "A gangster adviser plays two rival bosses against each other in a Prohibition-era power struggle."
+  },
+  {
+    "title": "Fight Club",
+    "year": 1999,
+    "genre": "Thriller",
+    "clue": "An insomniac and a soap salesman build an underground brawling society that spirals toward anarchy."
+  },
+  {
+    "title": "The Sixth Sense",
+    "year": 1999,
+    "genre": "Thriller",
+    "clue": "A child psychologist treats a boy who claims to see dead people walking among the living."
+  },
+  {
+    "title": "Basic Instinct",
+    "year": 1992,
+    "genre": "Thriller",
+    "clue": "A detective investigating a rock star's murder becomes dangerously enthralled by the chief suspect."
+  },
+  {
+    "title": "The Fugitive",
+    "year": 1993,
+    "genre": "Thriller",
+    "clue": "A doctor wrongly convicted of his wife's murder escapes custody and hunts the actual killer."
+  },
+  {
+    "title": "Cape Fear",
+    "year": 1991,
+    "genre": "Thriller",
+    "clue": "A tattooed ex-con terrorises the lawyer he blames for his long prison sentence and the man's family."
+  },
+  {
+    "title": "The Game",
+    "year": 1997,
+    "genre": "Thriller",
+    "clue": "A wealthy banker's birthday present — a personalised real-life experience — quickly turns lethal."
+  },
+  {
+    "title": "Arlington Road",
+    "year": 1999,
+    "genre": "Thriller",
+    "clue": "A widowed professor grows convinced his friendly suburban neighbour is a domestic terrorist."
+  },
+  {
+    "title": "Fallen",
+    "year": 1998,
+    "genre": "Thriller",
+    "clue": "A detective realizes a demon is leaping between human bodies through a city's crowded streets."
+  },
+  {
+    "title": "Breakdown",
+    "year": 1997,
+    "genre": "Thriller",
+    "clue": "A man's wife vanishes after their SUV breaks down on a remote desert highway."
+  },
+  {
+    "title": "Primal Fear",
+    "year": 1996,
+    "genre": "Thriller",
+    "clue": "A hotshot attorney defends an altar boy accused of murdering a Chicago archbishop."
+  },
+  {
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "genre": "Thriller",
+    "clue": "An FBI trainee seeks a serial killer's help to catch another who skins his victims."
+  },
+  {
+    "title": "Copycat",
+    "year": 1995,
+    "genre": "Thriller",
+    "clue": "An agoraphobic criminal psychologist and a detective pursue a killer who copies famous murderers."
+  },
+  {
+    "title": "Speed",
+    "year": 1994,
+    "genre": "Action",
+    "clue": "A city bus is rigged to blow up if it drops below fifty miles per hour."
+  },
+  {
+    "title": "True Lies",
+    "year": 1994,
+    "genre": "Action",
+    "clue": "A secret agent has hidden his double life from his bored wife until terrorists blow his cover."
+  },
+  {
+    "title": "Die Hard with a Vengeance",
+    "year": 1995,
+    "genre": "Action",
+    "clue": "A cop must solve a bomber's citywide riddles alongside a Harlem shopkeeper as his reluctant partner."
+  },
+  {
+    "title": "Con Air",
+    "year": 1997,
+    "genre": "Action",
+    "clue": "A decorated veteran hitches a prison transport flight that is hijacked by its own inmates."
+  },
+  {
+    "title": "The Rock",
+    "year": 1996,
+    "genre": "Action",
+    "clue": "A rogue general seizes Alcatraz and threatens to fire chemical rockets at San Francisco."
+  },
+  {
+    "title": "Mission: Impossible",
+    "year": 1996,
+    "genre": "Action",
+    "clue": "An agent framed for killing his team goes rogue to expose the mole who set him up."
+  },
+  {
+    "title": "Air Force One",
+    "year": 1997,
+    "genre": "Action",
+    "clue": "Terrorists hijack the presidential jet; the commander-in-chief decides to fight back himself."
+  },
+  {
+    "title": "Face/Off",
+    "year": 1997,
+    "genre": "Action",
+    "clue": "An agent and a terrorist surgically swap faces and identities, each trying to destroy the other."
+  },
+  {
+    "title": "The Long Kiss Goodnight",
+    "year": 1996,
+    "genre": "Action",
+    "clue": "An amnesiac schoolteacher discovers she was once a deadly government assassin."
+  },
+  {
+    "title": "Terminator 2",
+    "year": 1991,
+    "genre": "Action",
+    "clue": "A reprogrammed machine travels back to protect the boy it was originally sent to destroy."
+  },
+  {
+    "title": "Under Siege",
+    "year": 1992,
+    "genre": "Action",
+    "clue": "A Navy cook is the only crew member who can stop mercenaries from seizing a battleship's nuclear warheads."
+  },
+  {
+    "title": "Cliffhanger",
+    "year": 1993,
+    "genre": "Action",
+    "clue": "A mountain rescue ranger is hunted by thieves whose cash was lost on a peak during a botched mid-air heist."
+  },
+  {
+    "title": "Scream",
+    "year": 1996,
+    "genre": "Horror",
+    "clue": "A masked killer who knows every horror-movie rule stalks a teenager and her friends in a small town."
+  },
+  {
+    "title": "Interview with the Vampire",
+    "year": 1994,
+    "genre": "Horror",
+    "clue": "An 18th-century plantation owner is turned and spends centuries trapped alongside a reckless maker."
+  },
+  {
+    "title": "The Blair Witch Project",
+    "year": 1999,
+    "genre": "Horror",
+    "clue": "Three student filmmakers vanish in the woods; their footage is discovered a year later."
+  },
+  {
+    "title": "Candyman",
+    "year": 1992,
+    "genre": "Horror",
+    "clue": "A graduate student's research into an urban legend summons the hook-handed entity itself."
+  },
+  {
+    "title": "In the Mouth of Madness",
+    "year": 1994,
+    "genre": "Horror",
+    "clue": "An insurance investigator hunts a missing horror novelist whose fiction seems to rewrite reality."
+  },
+  {
+    "title": "Bram Stoker's Dracula",
+    "year": 1992,
+    "genre": "Horror",
+    "clue": "The original undead count travels from Transylvania to London to reclaim a centuries-old lost love."
+  },
+  {
+    "title": "The Craft",
+    "year": 1996,
+    "genre": "Horror",
+    "clue": "Four teenage girls form a coven and find their rapidly growing powers carry a terrible price."
+  },
+  {
+    "title": "Stir of Echoes",
+    "year": 1999,
+    "genre": "Horror",
+    "clue": "After being hypnotised at a party, a Chicago man begins receiving visions from a murdered girl."
+  },
+  {
+    "title": "Sleepy Hollow",
+    "year": 1999,
+    "genre": "Horror",
+    "clue": "A New York constable investigates beheadings in a village said to be haunted by a headless rider."
+  },
+  {
+    "title": "Jacob's Ladder",
+    "year": 1990,
+    "genre": "Horror",
+    "clue": "A Vietnam veteran is tormented by terrifying hallucinations and can no longer trust what is real."
+  },
+  {
+    "title": "Flatliners",
+    "year": 1990,
+    "genre": "Horror",
+    "clue": "Medical students take turns stopping their own hearts to glimpse what lies beyond death."
+  },
+  {
+    "title": "The People Under the Stairs",
+    "year": 1991,
+    "genre": "Horror",
+    "clue": "A boy breaks into a creepy landlord couple's house and discovers something monstrous locked below."
+  },
+  {
+    "title": "From Dusk Till Dawn",
+    "year": 1996,
+    "genre": "Horror",
+    "clue": "Two fugitive brothers stop at a strip club that turns out to be entirely run by vampires."
+  },
+  {
+    "title": "Home Alone",
+    "year": 1990,
+    "genre": "Comedy",
+    "clue": "An eight-year-old accidentally left behind rigs his house with traps to repel two bumbling burglars."
+  },
+  {
+    "title": "Mrs. Doubtfire",
+    "year": 1993,
+    "genre": "Comedy",
+    "clue": "A divorced father disguises himself as an elderly Scottish nanny to spend time with his own children."
+  },
+  {
+    "title": "Groundhog Day",
+    "year": 1993,
+    "genre": "Comedy",
+    "clue": "A cynical TV reporter relives the same February day over and over in a small Pennsylvania town."
+  },
+  {
+    "title": "Clueless",
+    "year": 1995,
+    "genre": "Comedy",
+    "clue": "A well-meaning Beverly Hills teen plays matchmaker for teachers and classmates with mixed results."
+  },
+  {
+    "title": "Wayne's World",
+    "year": 1992,
+    "genre": "Comedy",
+    "clue": "Two heavy-metal cable-access hosts take their basement TV series to a network — chaos follows."
+  },
+  {
+    "title": "Dumb and Dumber",
+    "year": 1994,
+    "genre": "Comedy",
+    "clue": "Two spectacularly dim friends drive cross-country to return a briefcase to a woman in Aspen."
+  },
+  {
+    "title": "The Birdcage",
+    "year": 1996,
+    "genre": "Comedy",
+    "clue": "A gay cabaret owner must pose as straight when his son's fiancee brings her senator father home."
+  },
+  {
+    "title": "Ace Ventura",
+    "year": 1994,
+    "genre": "Comedy",
+    "clue": "An eccentric Miami pet detective is hired to find the kidnapped mascot of a pro football team."
+  },
+  {
+    "title": "Liar Liar",
+    "year": 1997,
+    "genre": "Comedy",
+    "clue": "A compulsive attorney is cursed by his son's birthday wish to tell only the truth for one full day."
+  },
+  {
+    "title": "The Mask",
+    "year": 1994,
+    "genre": "Comedy",
+    "clue": "A timid bank clerk finds a Norse artefact that transforms him into a zany, unstoppable cartoon force."
+  },
+  {
+    "title": "Billy Madison",
+    "year": 1995,
+    "genre": "Comedy",
+    "clue": "A lazy heir must pass every grade from kindergarten through high school to inherit his father's company."
+  },
+  {
+    "title": "Happy Gilmore",
+    "year": 1996,
+    "genre": "Comedy",
+    "clue": "A failed hockey player discovers he can drive a ball enormous distances and joins the pro golf tour."
+  },
+  {
+    "title": "The Sandlot",
+    "year": 1993,
+    "genre": "Comedy",
+    "clue": "A new kid joins a neighbourhood baseball gang whose summer is upended when a ball flies over a fence."
+  },
+  {
+    "title": "Notting Hill",
+    "year": 1999,
+    "genre": "Romance",
+    "clue": "A humble London bookshop owner falls for a famous American actress who wanders into his shop."
+  },
+  {
+    "title": "Pretty Woman",
+    "year": 1990,
+    "genre": "Romance",
+    "clue": "A wealthy businessman hires a street worker as an escort for a week of corporate events in Beverly Hills."
+  },
+  {
+    "title": "Sleepless in Seattle",
+    "year": 1993,
+    "genre": "Romance",
+    "clue": "A widowed father's radio call-in story captivates a journalist who is already engaged to someone else."
+  },
+  {
+    "title": "You've Got Mail",
+    "year": 1998,
+    "genre": "Romance",
+    "clue": "Two rival bookshop owners fall for each other online without knowing they are business enemies."
+  },
+  {
+    "title": "My Best Friend's Wedding",
+    "year": 1997,
+    "genre": "Romance",
+    "clue": "A food critic realises she is in love the moment her closest companion announces he is marrying someone else."
+  },
+  {
+    "title": "While You Were Sleeping",
+    "year": 1995,
+    "genre": "Romance",
+    "clue": "A transit worker saves a stranger's life and is mistakenly introduced to his family as his fiancee."
+  },
+  {
+    "title": "Sense and Sensibility",
+    "year": 1995,
+    "genre": "Romance",
+    "clue": "Two sisters navigate love, loss, and social pressure in Regency England with contrasting natures."
+  },
+  {
+    "title": "Four Weddings and a Funeral",
+    "year": 1994,
+    "genre": "Romance",
+    "clue": "A commitment-phobic Englishman keeps bumping into the same American woman at social occasions."
+  },
+  {
+    "title": "The Wedding Singer",
+    "year": 1998,
+    "genre": "Romance",
+    "clue": "A jilted 1980s entertainer at receptions falls for a waitress about to marry the wrong man."
+  },
+  {
+    "title": "French Kiss",
+    "year": 1995,
+    "genre": "Romance",
+    "clue": "A nervous Canadian flyer chases her fiance to France and gets entangled with a wily Parisian thief."
+  },
+  {
+    "title": "Only You",
+    "year": 1994,
+    "genre": "Romance",
+    "clue": "A woman convinced she has a destined lover travels across Italy tracking down his name."
+  },
+  {
+    "title": "Before Sunrise",
+    "year": 1995,
+    "genre": "Romance",
+    "clue": "Two strangers meet on a train and spend one night wandering Vienna, knowing they may never meet again."
+  },
+  {
+    "title": "Emma",
+    "year": 1996,
+    "genre": "Romance",
+    "clue": "A self-appointed village matchmaker meddles in everyone's love life while missing her own feelings."
+  },
+  {
+    "title": "12 Monkeys",
+    "year": 1995,
+    "genre": "Sci-Fi",
+    "clue": "A convict is sent back from a plague-ravaged future to find the source of a virus that wiped out humanity."
+  },
+  {
+    "title": "Gattaca",
+    "year": 1997,
+    "genre": "Sci-Fi",
+    "clue": "A genetically inferior man assumes a valid's identity to fulfil his dream of reaching outer space."
+  },
+  {
+    "title": "Contact",
+    "year": 1997,
+    "genre": "Sci-Fi",
+    "clue": "A radio astronomer detects an alien signal and fights political opposition to pursue a historic encounter."
+  },
+  {
+    "title": "Dark City",
+    "year": 1998,
+    "genre": "Sci-Fi",
+    "clue": "A man wakes with no memory in a metropolis where alien beings reshape reality every night at midnight."
+  },
+  {
+    "title": "Men in Black",
+    "year": 1997,
+    "genre": "Sci-Fi",
+    "clue": "A New York cop joins a secret government agency that monitors and polices alien activity on Earth."
+  },
+  {
+    "title": "Independence Day",
+    "year": 1996,
+    "genre": "Sci-Fi",
+    "clue": "Massive alien ships appear over every major metropolis; a ragtag group launches a last-ditch counterattack."
+  },
+  {
+    "title": "Stargate",
+    "year": 1994,
+    "genre": "Sci-Fi",
+    "clue": "A linguist and a colonel step through an ancient Egyptian portal and emerge on a world ruled by a false god."
+  },
+  {
+    "title": "Event Horizon",
+    "year": 1997,
+    "genre": "Sci-Fi",
+    "clue": "A rescue crew boards a reappeared experimental ship and finds it has passed through a dimension of pure evil."
+  },
+  {
+    "title": "eXistenZ",
+    "year": 1999,
+    "genre": "Sci-Fi",
+    "clue": "A game designer plugs into her own creation and can no longer tell where it ends and reality begins."
+  },
+  {
+    "title": "Sphere",
+    "year": 1998,
+    "genre": "Sci-Fi",
+    "clue": "Scientists dive to a sunken spacecraft and find a golden object that manifests their deepest fears."
+  },
+  {
+    "title": "Species",
+    "year": 1995,
+    "genre": "Sci-Fi",
+    "clue": "Scientists breed an alien-human hybrid who escapes a lab and seeks to reproduce before a team can stop her."
+  },
+  {
+    "title": "Braveheart",
+    "year": 1995,
+    "genre": "War",
+    "clue": "A Scottish rebel leads an uprising against English rule after English soldiers murder his wife."
+  },
+  {
+    "title": "Unforgiven",
+    "year": 1992,
+    "genre": "Western",
+    "clue": "A retired outlaw takes one last bounty job and confronts the brutal cost of a life of violence."
+  },
+  {
+    "title": "The Last of the Mohicans",
+    "year": 1992,
+    "genre": "War",
+    "clue": "A frontiersman escorts two sisters through colonial-era wilderness warfare, fighting to keep them safe."
+  },
+  {
+    "title": "Tombstone",
+    "year": 1993,
+    "genre": "Western",
+    "clue": "Wyatt Earp and his brothers try to retire in Arizona but are drawn into a bloody feud with outlaw cowboys."
+  },
+  {
+    "title": "Dances with Wolves",
+    "year": 1990,
+    "genre": "Western",
+    "clue": "A Union soldier posted alone on the frontier gradually becomes part of a Lakota Sioux community."
+  },
+  {
+    "title": "Aladdin",
+    "year": 1992,
+    "genre": "Animation",
+    "clue": "A street thief uses three wishes from a genie to win a princess and defeat a scheming vizier."
+  },
+  {
+    "title": "Beauty and the Beast",
+    "year": 1991,
+    "genre": "Animation",
+    "clue": "A young woman held captive in an enchanted castle slowly falls for its monstrous lord."
+  },
+  {
+    "title": "The Little Mermaid",
+    "year": 1989,
+    "genre": "Animation",
+    "clue": "A young sea creature trades her voice to a sea witch for a chance to live on land."
+  },
+  {
+    "title": "Mulan",
+    "year": 1998,
+    "genre": "Animation",
+    "clue": "A young woman disguises herself as a soldier to fight in her ailing father's place."
+  },
+  {
+    "title": "Tarzan",
+    "year": 1999,
+    "genre": "Animation",
+    "clue": "A man raised by apes in the jungle encounters explorers and must choose two worlds."
+  },
+  {
+    "title": "Chicken Run",
+    "year": 2000,
+    "genre": "Animation",
+    "clue": "Hens on a farm plot a daring escape before their owner switches to making pies."
+  },
+  {
+    "title": "Shrek",
+    "year": 2001,
+    "genre": "Animation",
+    "clue": "A grumpy ogre rescues a princess to reclaim his swamp, joined by a talking donkey."
+  },
+  {
+    "title": "Finding Nemo",
+    "year": 2003,
+    "genre": "Animation",
+    "clue": "An anxious clownfish crosses the ocean to rescue his son from a dentist's tank."
+  },
+  {
+    "title": "Ice Age",
+    "year": 2002,
+    "genre": "Animation",
+    "clue": "A mammoth, a sloth, and a saber-tooth return a lost human baby to its tribe."
+  },
+  {
+    "title": "Monsters Inc",
+    "year": 2001,
+    "genre": "Animation",
+    "clue": "Top scarers at a monster utility company discover a child can power their city with laughter."
+  },
+  {
+    "title": "The Incredibles",
+    "year": 2004,
+    "genre": "Animation",
+    "clue": "A family of retired superheroes must come out of hiding when a villain targets them."
+  },
+  {
+    "title": "Ratatouille",
+    "year": 2007,
+    "genre": "Animation",
+    "clue": "A rat with a gift for cooking secretly guides a hapless young chef in a Paris kitchen."
+  },
+  {
+    "title": "WALL-E",
+    "year": 2008,
+    "genre": "Animation",
+    "clue": "A small waste-compacting robot left alone on Earth falls for a sleek probe sent from space."
+  },
+  {
+    "title": "Up",
+    "year": 2009,
+    "genre": "Animation",
+    "clue": "An old widower floats his house to South America on balloons and gains an unlikely companion."
+  },
+  {
+    "title": "Tangled",
+    "year": 2010,
+    "genre": "Animation",
+    "clue": "A girl with magical hair escapes her tower with a thief to see floating lanterns on her birthday."
+  },
+  {
+    "title": "Brave",
+    "year": 2012,
+    "genre": "Animation",
+    "clue": "A Scottish princess defies tradition and must lift a spell that has transformed her mother."
+  },
+  {
+    "title": "Frozen",
+    "year": 2013,
+    "genre": "Animation",
+    "clue": "A princess embarks on a perilous journey to find her sister whose powers have locked the land in ice."
+  },
+  {
+    "title": "Zootopia",
+    "year": 2016,
+    "genre": "Animation",
+    "clue": "A rookie bunny cop and a sly fox uncover a conspiracy in a city of evolved mammals."
+  },
+  {
+    "title": "Moana",
+    "year": 2016,
+    "genre": "Animation",
+    "clue": "A chief's daughter sails beyond the reef to restore a stolen relic and save her island."
+  },
+  {
+    "title": "Coco",
+    "year": 2017,
+    "genre": "Animation",
+    "clue": "A boy who sneaks into the land of the dead on Dia de los Muertos seeks his great-great-grandfather."
+  },
+  {
+    "title": "Matilda",
+    "year": 1996,
+    "genre": "Family",
+    "clue": "A brilliant girl discovers telekinetic powers and uses them against a tyrannical headmistress."
+  },
+  {
+    "title": "The NeverEnding Story",
+    "year": 1984,
+    "genre": "Fantasy",
+    "clue": "A boy reading a magical book is drawn into a crumbling fantasy world that needs a human dreamer."
+  },
+  {
+    "title": "Hook",
+    "year": 1991,
+    "genre": "Fantasy",
+    "clue": "A grown-up Peter has forgotten his past and must return to Neverland to save his children."
+  },
+  {
+    "title": "Jumanji",
+    "year": 1995,
+    "genre": "Adventure",
+    "clue": "A boy trapped in a board game for decades is freed and must finish it to undo its chaos."
+  },
+  {
+    "title": "Fantasia 2000",
+    "year": 1999,
+    "genre": "Animation",
+    "clue": "A concert of animated vignettes set to classical music, from flying whales to a sorcerer's broom."
+  },
+  {
+    "title": "Spider-Man Into the Spider-Verse",
+    "year": 2018,
+    "genre": "Animation",
+    "clue": "A Brooklyn teen gains web powers and meets heroes from parallel dimensions to stop a collider."
+  },
+  {
+    "title": "The Iron Giant",
+    "year": 1999,
+    "genre": "Animation",
+    "clue": "A boy in 1950s Maine befriends a colossal metal being from outer space while a paranoid agent pursues it."
+  },
+  {
+    "title": "Anastasia",
+    "year": 1997,
+    "genre": "Animation",
+    "clue": "An amnesiac girl is convinced she is a lost Russian duchess and journeys to Paris to find her family."
+  },
+  {
+    "title": "The Prince of Egypt",
+    "year": 1998,
+    "genre": "Animation",
+    "clue": "A Hebrew slave raised as a royal leads his people to freedom after a divine revelation in the desert."
+  },
+  {
+    "title": "A Bug's Life",
+    "year": 1998,
+    "genre": "Animation",
+    "clue": "An inventive ant accidentally hires circus bugs instead of warriors to defend his colony from locusts."
+  },
+  {
+    "title": "Antz",
+    "year": 1998,
+    "genre": "Animation",
+    "clue": "A neurotic worker ant poses as a soldier to impress a princess and uncovers a general's treachery."
+  },
+  {
+    "title": "Lilo and Stitch",
+    "year": 2002,
+    "genre": "Animation",
+    "clue": "A lonely Hawaiian girl adopts an alien experiment as her dog, unaware of his destructive origins."
+  },
+  {
+    "title": "Brother Bear",
+    "year": 2003,
+    "genre": "Animation",
+    "clue": "A young hunter is transformed into the creature he killed and must journey north to become human again."
+  },
+  {
+    "title": "The Emperor's New Groove",
+    "year": 2000,
+    "genre": "Animation",
+    "clue": "A selfish ruler turned into a llama must work with a peasant to reclaim his throne."
+  },
+  {
+    "title": "Atlantis The Lost Empire",
+    "year": 2001,
+    "genre": "Animation",
+    "clue": "A young linguist joins an expedition that discovers a submerged civilization below the ocean."
+  },
+  {
+    "title": "Treasure Planet",
+    "year": 2002,
+    "genre": "Animation",
+    "clue": "A rebellious teen sails a solar-powered galleon through the cosmos on a hunt for a pirate's trove."
+  },
+  {
+    "title": "Open Season",
+    "year": 2006,
+    "genre": "Animation",
+    "clue": "A domesticated bear and a fast-talking deer try to survive in the wild before the hunters arrive."
+  },
+  {
+    "title": "Over the Hedge",
+    "year": 2006,
+    "genre": "Animation",
+    "clue": "A con-artist raccoon manipulates woodland animals to gather food from the suburb that invaded their forest."
+  },
+  {
+    "title": "Happy Feet",
+    "year": 2006,
+    "genre": "Animation",
+    "clue": "A penguin who cannot sing but taps brilliantly sets off to find why his colony's fish are vanishing."
+  },
+  {
+    "title": "Bee Movie",
+    "year": 2007,
+    "genre": "Animation",
+    "clue": "A bee who sues the human race for stealing honey must decide what victory actually means."
+  },
+  {
+    "title": "Kung Fu Panda",
+    "year": 2008,
+    "genre": "Animation",
+    "clue": "A clumsy noodle-shop bear is chosen as a legendary warrior and must defeat a vengeful snow leopard."
+  },
+  {
+    "title": "Madagascar",
+    "year": 2005,
+    "genre": "Animation",
+    "clue": "Zoo animals are shipped to Africa but shipwrecked on a wild island ruled by dancing lemurs."
+  },
+  {
+    "title": "Shark Tale",
+    "year": 2004,
+    "genre": "Animation",
+    "clue": "A small fish falsely claims to have killed a deadly predator and becomes a celebrity in an undersea city."
+  },
+  {
+    "title": "Robots",
+    "year": 2005,
+    "genre": "Animation",
+    "clue": "A young inventor robot travels to the city to meet his hero but finds the company under corrupt control."
+  },
+  {
+    "title": "Megamind",
+    "year": 2010,
+    "genre": "Animation",
+    "clue": "A supervillain defeats his hero and discovers he has no purpose without someone to fight."
+  },
+  {
+    "title": "How to Train Your Dragon",
+    "year": 2010,
+    "genre": "Animation",
+    "clue": "A Viking teen befriends a rare wounded creature and challenges his clan's tradition of slaying them."
+  },
+  {
+    "title": "Despicable Me",
+    "year": 2010,
+    "genre": "Animation",
+    "clue": "A scheming villain adopts three orphan girls as pawns but finds himself becoming their real father."
+  },
+  {
+    "title": "Puss in Boots",
+    "year": 2011,
+    "genre": "Animation",
+    "clue": "A swashbuckling cat teams with a treacherous duo to steal magic beans from outlaws."
+  },
+  {
+    "title": "Rise of the Guardians",
+    "year": 2012,
+    "genre": "Animation",
+    "clue": "Holiday figures including a tooth fairy and sandman band together to fight a fear-spreading villain."
+  },
+  {
+    "title": "Wreck-It Ralph",
+    "year": 2012,
+    "genre": "Animation",
+    "clue": "An arcade game villain grows tired of losing and sneaks into other games to prove he can be a hero."
+  },
+  {
+    "title": "Turbo",
+    "year": 2013,
+    "genre": "Animation",
+    "clue": "A garden snail with a freak accident granting him speed enters the Indianapolis 500."
+  },
+  {
+    "title": "The Croods",
+    "year": 2013,
+    "genre": "Animation",
+    "clue": "A prehistoric family must cross dangerous terrain when their cave is destroyed, guided by a clever loner."
+  },
+  {
+    "title": "Mr Peabody and Sherman",
+    "year": 2014,
+    "genre": "Animation",
+    "clue": "A genius dog and his boy use a time machine to fix a ripple in history before it unravels."
+  },
+  {
+    "title": "Big Hero 6",
+    "year": 2014,
+    "genre": "Animation",
+    "clue": "A teen robotics prodigy and his inflatable care bot form a superhero team to avenge a tragedy."
+  },
+  {
+    "title": "Home",
+    "year": 2015,
+    "genre": "Animation",
+    "clue": "An alien who hides from his own kind befriends a girl searching for her mother across a conquered Earth."
+  },
+  {
+    "title": "The Good Dinosaur",
+    "year": 2015,
+    "genre": "Animation",
+    "clue": "In a world where dinosaurs never went extinct, a young dino bonds with a feral human boy."
+  },
+  {
+    "title": "Storks",
+    "year": 2016,
+    "genre": "Animation",
+    "clue": "A delivery stork accidentally activates a baby-making machine and must deliver the infant before anyone notices."
+  },
+  {
+    "title": "Trolls",
+    "year": 2016,
+    "genre": "Animation",
+    "clue": "A relentlessly upbeat princess and her grumpy companion must save their village from creatures who eat joy."
+  },
+  {
+    "title": "The Boss Baby",
+    "year": 2017,
+    "genre": "Animation",
+    "clue": "A boy discovers his new infant brother is actually a suit-wearing corporate agent on a secret mission."
+  },
+  {
+    "title": "Ferdinand",
+    "year": 2017,
+    "genre": "Animation",
+    "clue": "A giant but gentle bull who prefers flowers over fighting is forced into a bullfighting arena."
+  },
+  {
+    "title": "Captain Underpants",
+    "year": 2017,
+    "genre": "Animation",
+    "clue": "Two prankster boys hypnotize their principal into believing he is a ridiculous flying superhero."
+  },
+  {
+    "title": "Early Man",
+    "year": 2018,
+    "genre": "Animation",
+    "clue": "A Stone Age tribe must win a soccer match against a technologically superior Bronze Age city."
+  },
+  {
+    "title": "Isle of Dogs",
+    "year": 2018,
+    "genre": "Animation",
+    "clue": "A boy flies to a quarantined island of exiled canines to find his loyal guardian among them."
+  },
+  {
+    "title": "Missing Link",
+    "year": 2019,
+    "genre": "Animation",
+    "clue": "A Victorian explorer helps a lonely Sasquatch travel to the Himalayas to find mythical relatives."
+  },
+  {
+    "title": "Klaus",
+    "year": 2019,
+    "genre": "Animation",
+    "clue": "A lazy postman exiled to a frozen town befriends a reclusive toy-maker, sparking a gift-giving tradition."
+  },
+  {
+    "title": "Onward",
+    "year": 2020,
+    "genre": "Animation",
+    "clue": "Two elf brothers use an incomplete magic spell to briefly revive their late father for one day."
+  },
+  {
+    "title": "Soul",
+    "year": 2020,
+    "genre": "Animation",
+    "clue": "A jazz musician on the brink of success accidentally leaves his body and must find his way back."
+  },
+  {
+    "title": "Luca",
+    "year": 2021,
+    "genre": "Animation",
+    "clue": "Two sea creatures disguise themselves as human boys and spend a summer in a coastal Italian town."
+  },
+  {
+    "title": "The Hunchback of Notre Dame",
+    "year": 1996,
+    "genre": "Animation",
+    "clue": "A deformed bell-ringer kept hidden in a cathedral falls for a free-spirited Roma woman."
+  },
+  {
+    "title": "Hercules",
+    "year": 1997,
+    "genre": "Animation",
+    "clue": "A half-god raised as a mortal must prove his worth by battling monsters sent by his uncle."
+  },
+  {
+    "title": "The Rescuers Down Under",
+    "year": 1990,
+    "genre": "Animation",
+    "clue": "Two mouse agents fly to Australia to rescue a boy held captive by a poacher hunting a golden eagle."
+  },
+  {
+    "title": "Home Alone 2 Lost in New York",
+    "year": 1992,
+    "genre": "Comedy",
+    "clue": "A boy separated from his family in the city sets traps for two crooks in an empty mansion."
+  },
+  {
+    "title": "Ace Ventura Pet Detective",
+    "year": 1994,
+    "genre": "Comedy",
+    "clue": "A wacky private investigator specializing in animals tracks the kidnapped mascot of an NFL team."
+  },
+  {
+    "title": "Twister",
+    "year": 1996,
+    "genre": "Action",
+    "clue": "A pair of storm chasers race to plant sensors inside deadly tornadoes for a breakthrough study."
+  },
+  {
+    "title": "The Fifth Element",
+    "year": 1997,
+    "genre": "Sci-Fi",
+    "clue": "A futuristic cabdriver must protect a mysterious woman who is the key to defeating an approaching evil."
+  },
+  {
+    "title": "Rob Roy",
+    "year": 1995,
+    "genre": "Adventure",
+    "clue": "A Scottish clan leader seeks a loan to save his people and is betrayed, sparking a brutal vendetta."
+  },
+  {
+    "title": "Robin Hood Prince of Thieves",
+    "year": 1991,
+    "genre": "Adventure",
+    "clue": "A crusading nobleman returns home to find his land seized and leads outlaws against a cruel sheriff."
+  },
+  {
+    "title": "Gladiator",
+    "year": 2000,
+    "genre": "Action",
+    "clue": "A Roman general enslaved seeks vengeance against the emperor who murdered his family in cold blood."
+  },
+  {
+    "title": "Memento",
+    "year": 2000,
+    "genre": "Mystery",
+    "clue": "A man with no short-term retention hunts his wife's killer using body tattoos as his only clues."
+  },
+  {
+    "title": "Mulholland Drive",
+    "year": 2001,
+    "genre": "Mystery",
+    "clue": "An aspiring actress and an amnesiac woman unravel a surreal Hollywood nightmare together in LA."
+  },
+  {
+    "title": "Minority Report",
+    "year": 2002,
+    "genre": "Sci-Fi",
+    "clue": "A cop in a psychic crime unit goes on the run after seers predict he will commit murder."
+  },
+  {
+    "title": "Catch Me If You Can",
+    "year": 2002,
+    "genre": "Crime",
+    "clue": "A teen con artist impersonates a pilot, doctor, and lawyer while an FBI agent relentlessly pursues him."
+  },
+  {
+    "title": "Blood Diamond",
+    "year": 2006,
+    "genre": "Thriller",
+    "clue": "A smuggler and a fisherman risk their lives over a massive gem hidden during a brutal civil war."
+  },
+  {
+    "title": "The Departed",
+    "year": 2006,
+    "genre": "Crime",
+    "clue": "A cop infiltrates the mob while a gangster infiltrates the police, each hunting the other's mole."
+  },
+  {
+    "title": "Munich",
+    "year": 2005,
+    "genre": "Thriller",
+    "clue": "A Mossad agent leads a secret squad hunting every man responsible for an Olympic massacre."
+  },
+  {
+    "title": "Zodiac",
+    "year": 2007,
+    "genre": "Mystery",
+    "clue": "A cartoonist becomes obsessed with decoding letters from a serial killer terrorizing San Francisco."
+  },
+  {
+    "title": "No Country for Old Men",
+    "year": 2007,
+    "genre": "Thriller",
+    "clue": "A hunter stumbles on drug money and a relentless coin-flipping assassin begins tracking him across Texas."
+  },
+  {
+    "title": "There Will Be Blood",
+    "year": 2007,
+    "genre": "Drama",
+    "clue": "A ruthless oilman's empire expands as his rivalry with a local preacher turns consuming and violent."
+  },
+  {
+    "title": "Training Day",
+    "year": 2001,
+    "genre": "Crime",
+    "clue": "A rookie cop's first shift with a corrupt narcotics detective spirals into a terrifying day of violence."
+  },
+  {
+    "title": "Collateral",
+    "year": 2004,
+    "genre": "Thriller",
+    "clue": "A cab driver is forced at gunpoint to chauffeur a hitman through five kills across one single night in LA."
+  },
+  {
+    "title": "Batman Begins",
+    "year": 2005,
+    "genre": "Action",
+    "clue": "A billionaire trains in ninja arts abroad and returns home to become a costumed vigilante."
+  },
+  {
+    "title": "Casino Royale",
+    "year": 2006,
+    "genre": "Action",
+    "clue": "A newly promoted spy earns his license to kill by facing a terrorist financier in a high-stakes poker game."
+  },
+  {
+    "title": "The Bourne Identity",
+    "year": 2002,
+    "genre": "Action",
+    "clue": "A man pulled from the sea with no memories discovers he is a trained government assassin on the run."
+  },
+  {
+    "title": "300",
+    "year": 2007,
+    "genre": "Action",
+    "clue": "A Spartan king leads a tiny band of warriors to hold a mountain pass against a massive Persian army."
+  },
+  {
+    "title": "V for Vendetta",
+    "year": 2005,
+    "genre": "Action",
+    "clue": "A masked vigilante in a fascist future Britain recruits a young woman to ignite a people's uprising."
+  },
+  {
+    "title": "Children of Men",
+    "year": 2006,
+    "genre": "Sci-Fi",
+    "clue": "In a future where humanity is infertile, a jaded bureaucrat escorts the first pregnant woman in years to safety."
+  },
+  {
+    "title": "Pan's Labyrinth",
+    "year": 2006,
+    "genre": "Fantasy",
+    "clue": "A girl in post-civil-war Spain escapes a brutal stepfather through a secretive underground fairy realm."
+  },
+  {
+    "title": "Oldboy",
+    "year": 2003,
+    "genre": "Mystery",
+    "clue": "A man imprisoned fifteen years without explanation is freed and given five days to find out why."
+  },
+  {
+    "title": "City of God",
+    "year": 2002,
+    "genre": "Crime",
+    "clue": "A boy growing up in a violent Rio slum chooses photography while those around him choose crime and guns."
+  },
+  {
+    "title": "Crouching Tiger Hidden Dragon",
+    "year": 2000,
+    "genre": "Action",
+    "clue": "Two warriors search for a stolen legendary sword while a rebellious noblewoman discovers her own destiny."
+  },
+  {
+    "title": "Requiem for a Dream",
+    "year": 2000,
+    "genre": "Drama",
+    "clue": "Four people in Brooklyn see their lives disintegrate as separate addictions consume each of them whole."
+  },
+  {
+    "title": "Amores Perros",
+    "year": 2000,
+    "genre": "Drama",
+    "clue": "Three stories collide at a Mexico City car crash: a runaway lover, a hit man, and a wandering vagrant."
+  },
+  {
+    "title": "Road to Perdition",
+    "year": 2002,
+    "genre": "Crime",
+    "clue": "A mob enforcer and his surviving son go on the run after a jealous heir murders the rest of their family."
+  },
+  {
+    "title": "Mystic River",
+    "year": 2003,
+    "genre": "Mystery",
+    "clue": "Three childhood friends reunite when one's daughter is murdered, dragging buried trauma into the open."
+  },
+  {
+    "title": "21 Grams",
+    "year": 2003,
+    "genre": "Drama",
+    "clue": "A dying professor, a grieving mother, and a reborn criminal are bound together by a fatal accident."
+  },
+  {
+    "title": "Infernal Affairs",
+    "year": 2002,
+    "genre": "Crime",
+    "clue": "A triad mole in the police and a cop inside the triad frantically try to expose each other first."
+  },
+  {
+    "title": "The Prestige",
+    "year": 2006,
+    "genre": "Mystery",
+    "clue": "Two rival Victorian magicians destroy each other's lives in a bitter obsession over a vanishing act's secret."
+  },
+  {
+    "title": "The Lives of Others",
+    "year": 2006,
+    "genre": "Thriller",
+    "clue": "An East German secret police agent surveilling a playwright slowly finds his loyalty to the state crumbling."
+  },
+  {
+    "title": "United 93",
+    "year": 2006,
+    "genre": "Thriller",
+    "clue": "Passengers aboard a hijacked plane vote to storm the cockpit and prevent it becoming another weapon."
+  },
+  {
+    "title": "Letters from Iwo Jima",
+    "year": 2006,
+    "genre": "War",
+    "clue": "Japanese soldiers write final messages home as they defend an island they know they cannot hold."
+  },
+  {
+    "title": "The Assassination of Jesse James",
+    "year": 2007,
+    "genre": "Western",
+    "clue": "A young outlaw's creeping obsession with a famous gunman spirals toward a premeditated killing."
+  },
+  {
+    "title": "Gone Baby Gone",
+    "year": 2007,
+    "genre": "Mystery",
+    "clue": "Two private investigators search a Boston neighborhood for a missing child and unearth a terrible conspiracy."
+  },
+  {
+    "title": "Eastern Promises",
+    "year": 2007,
+    "genre": "Crime",
+    "clue": "A London midwife follows a dead teenager's diary into the brutal heart of the Russian mob."
+  },
+  {
+    "title": "Into the Wild",
+    "year": 2007,
+    "genre": "Adventure",
+    "clue": "A young graduate burns his savings, abandons his identity, and walks alone toward the Alaskan wilderness."
+  },
+  {
+    "title": "Atonement",
+    "year": 2007,
+    "genre": "Drama",
+    "clue": "A young girl's false accusation tears apart two lovers and haunts her conscience for the rest of her life."
+  },
+  {
+    "title": "Sweeney Todd",
+    "year": 2007,
+    "genre": "Musical",
+    "clue": "A wrongly transported barber returns to London and opens a murderous tonsorial shop above a pie parlor."
+  },
+  {
+    "title": "In Bruges",
+    "year": 2008,
+    "genre": "Crime",
+    "clue": "Two hit men hide in a Belgian medieval city after a botched job while their boss decides their fate."
+  },
+  {
+    "title": "Slumdog Millionaire",
+    "year": 2008,
+    "genre": "Drama",
+    "clue": "A Mumbai orphan reaches the final question on a TV game show; each answer connects to a trauma from his past."
+  },
+  {
+    "title": "Waltz with Bashir",
+    "year": 2008,
+    "genre": "War",
+    "clue": "An Israeli veteran pieces together his forgotten role in a 1982 massacre through fragmented animated memories."
+  },
+  {
+    "title": "Changeling",
+    "year": 2008,
+    "genre": "Mystery",
+    "clue": "A mother fights the LAPD after the boy returned to her following an abduction is not her son."
+  },
+  {
+    "title": "The Wrestler",
+    "year": 2008,
+    "genre": "Drama",
+    "clue": "An aging professional grappler trades his body for one last shot at the crowd's love, losing everything else."
+  },
+  {
+    "title": "Gran Torino",
+    "year": 2008,
+    "genre": "Drama",
+    "clue": "A bitter veteran in a changing Detroit neighborhood befriends his Hmong neighbors and becomes their defender."
+  },
+  {
+    "title": "Taken",
+    "year": 2008,
+    "genre": "Action",
+    "clue": "A retired spy uses a very particular set of skills to rescue his abducted daughter from sex traffickers in Paris."
+  },
+  {
+    "title": "Let the Right One In",
+    "year": 2008,
+    "genre": "Horror",
+    "clue": "A bullied twelve-year-old befriends the pale girl who moves in next door, who only appears after dark."
+  },
+  {
+    "title": "District 9",
+    "year": 2009,
+    "genre": "Sci-Fi",
+    "clue": "A bureaucrat relocating alien refugees in Johannesburg is exposed to a fluid that begins transforming his body."
+  },
+  {
+    "title": "A Prophet",
+    "year": 2009,
+    "genre": "Crime",
+    "clue": "A young Arab inmate in a French prison learns to survive by playing Corsican gangsters against each other."
+  },
+  {
+    "title": "The Hurt Locker",
+    "year": 2009,
+    "genre": "War",
+    "clue": "An adrenaline-addicted bomb disposal tech joins a squad in Baghdad and puts every member at risk."
+  },
+  {
+    "title": "Inglourious Basterds",
+    "year": 2009,
+    "genre": "War",
+    "clue": "A Jewish cinema owner and a Jewish-American squad separately plot to kill Nazi leadership at a premiere."
+  },
+  {
+    "title": "Public Enemies",
+    "year": 2009,
+    "genre": "Crime",
+    "clue": "The FBI's first boss hunts a Depression-era bank robber who became America's most beloved outlaw."
+  },
+  {
+    "title": "The White Ribbon",
+    "year": 2009,
+    "genre": "Mystery",
+    "clue": "A series of cruel unexplained acts terrorize a Protestant village in Germany just before the First World War."
+  },
+  {
+    "title": "Moon",
+    "year": 2009,
+    "genre": "Sci-Fi",
+    "clue": "A lone worker at a lunar mining station near the end of his contract makes a disturbing discovery about himself."
+  },
+  {
+    "title": "Star Trek",
+    "year": 2009,
+    "genre": "Sci-Fi",
+    "clue": "A young brash cadet and a half-human science officer clash while a time-traveling villain destroys their worlds."
+  },
+  {
+    "title": "Avatar",
+    "year": 2009,
+    "genre": "Sci-Fi",
+    "clue": "A paralyzed marine inhabits an alien body on a lush moon and defects to protect its indigenous people from invasion."
+  },
+  {
+    "title": "The Road",
+    "year": 2009,
+    "genre": "Drama",
+    "clue": "A father and his young son traverse a burned and lawless America searching for safety and the coast."
+  },
+  {
+    "title": "Sherlock Holmes",
+    "year": 2009,
+    "genre": "Mystery",
+    "clue": "A Victorian detective uses combat and deduction to thwart a resurrected occultist threatening all of Britain."
+  },
+  {
+    "title": "The Bourne Supremacy",
+    "year": 2004,
+    "genre": "Action",
+    "clue": "A former spy drawn back into violence discovers he was framed for a Berlin murder and hunts the truth."
+  },
+  {
+    "title": "The Bourne Ultimatum",
+    "year": 2007,
+    "genre": "Action",
+    "clue": "A trained killer dismantles the program that created him by hunting its architects across continents."
+  },
+  {
+    "title": "The Italian Job",
+    "year": 2003,
+    "genre": "Action",
+    "clue": "A crew of thieves betrayed in Venice regroups to steal back their gold using Mini Coopers through Los Angeles."
+  },
+  {
+    "title": "Ocean's Eleven",
+    "year": 2001,
+    "genre": "Crime",
+    "clue": "A recently paroled thief assembles ten specialists to rob three Las Vegas casinos simultaneously on fight night."
+  },
+  {
+    "title": "Snatch",
+    "year": 2000,
+    "genre": "Crime",
+    "clue": "A stolen eighty-six-carat gem passes through bare-knuckle fighters, gangsters, and incompetent thieves in London."
+  },
+  {
+    "title": "Layer Cake",
+    "year": 2004,
+    "genre": "Crime",
+    "clue": "A composed cocaine distributor planning retirement is pulled into chaos when a boss asks two dangerous favors."
+  },
+  {
+    "title": "Matchstick Men",
+    "year": 2003,
+    "genre": "Crime",
+    "clue": "A con man with severe phobias meets the teenage daughter he never knew existed, then agrees to one last scam."
+  },
+  {
+    "title": "The Constant Gardener",
+    "year": 2005,
+    "genre": "Thriller",
+    "clue": "A mild British diplomat uncovers a pharmaceutical conspiracy after his activist wife is murdered in Kenya."
+  },
+  {
+    "title": "Syriana",
+    "year": 2005,
+    "genre": "Thriller",
+    "clue": "A CIA agent, a lawyer, and a Texas executive navigate the corrupt global machinery of the oil industry."
+  },
+  {
+    "title": "Michael Clayton",
+    "year": 2007,
+    "genre": "Thriller",
+    "clue": "A law firm's fixer discovers his colleague exposed a deadly corporate cover-up before having a breakdown."
+  },
+  {
+    "title": "Breach",
+    "year": 2007,
+    "genre": "Thriller",
+    "clue": "A young FBI agent is tasked with helping catch a veteran colleague who sold secrets to Russia for years."
+  },
+  {
+    "title": "Panic Room",
+    "year": 2002,
+    "genre": "Thriller",
+    "clue": "A mother and her daughter lock themselves in a fortified safe space while burglars try to get inside."
+  },
+  {
+    "title": "Phone Booth",
+    "year": 2002,
+    "genre": "Thriller",
+    "clue": "A publicist is pinned in a Manhattan call box by a sniper demanding he confess his lies on a live feed."
+  },
+  {
+    "title": "Kiss Kiss Bang Bang",
+    "year": 2005,
+    "genre": "Mystery",
+    "clue": "A burglar-turned-actor teams with a private eye in Hollywood and blunders into a real murder conspiracy."
+  },
+  {
+    "title": "Sin City",
+    "year": 2005,
+    "genre": "Crime",
+    "clue": "Three interlocking tales of brutal vengeance and corrupt cops play out in a stylized monochrome metropolis."
+  },
+  {
+    "title": "A History of Violence",
+    "year": 2005,
+    "genre": "Thriller",
+    "clue": "A small-town diner owner becomes a hero after a shooting, but the attention awakens men from his buried past."
+  },
+  {
+    "title": "The Butterfly Effect",
+    "year": 2004,
+    "genre": "Sci-Fi",
+    "clue": "A young man can re-enter his childhood memories and alter events, but every change worsens the present."
+  },
+  {
+    "title": "Deja Vu",
+    "year": 2006,
+    "genre": "Sci-Fi",
+    "clue": "An ATF agent uses a government surveillance system showing the past four days to prevent a ferry bombing."
+  },
+  {
+    "title": "Cloverfield",
+    "year": 2008,
+    "genre": "Sci-Fi",
+    "clue": "A group of Manhattan friends flees a monster attack while one of them films everything on a handheld camera."
+  },
+  {
+    "title": "28 Days Later",
+    "year": 2002,
+    "genre": "Horror",
+    "clue": "A man wakes from a coma to find London deserted after a virus turns the infected into raging killers."
+  },
+  {
+    "title": "The Descent",
+    "year": 2005,
+    "genre": "Horror",
+    "clue": "Six women on a caving trip become trapped underground and discover they are not the cave's only inhabitants."
+  },
+  {
+    "title": "Saw",
+    "year": 2004,
+    "genre": "Horror",
+    "clue": "Two men wake chained in a filthy room, left tools and a dead body, and must solve a sadistic puzzle to survive."
+  },
+  {
+    "title": "American Psycho",
+    "year": 2000,
+    "genre": "Thriller",
+    "clue": "A wealthy Manhattan banker hides a homicidal secret life behind his obsession with business cards and suits."
+  },
+  {
+    "title": "The Gift",
+    "year": 2000,
+    "genre": "Mystery",
+    "clue": "A widowed psychic in a Southern town has visions that expose who murdered a local woman, putting her family at risk."
+  },
+  {
+    "title": "Secret Window",
+    "year": 2004,
+    "genre": "Thriller",
+    "clue": "A reclusive writer in a lakeside cabin is stalked by a stranger who accuses him of stealing his story."
+  },
+  {
+    "title": "The Illusionist",
+    "year": 2006,
+    "genre": "Mystery",
+    "clue": "A Vienna stage magician uses seemingly supernatural feats to reconnect with an aristocrat's betrothed."
+  },
+  {
+    "title": "Frequency",
+    "year": 2000,
+    "genre": "Sci-Fi",
+    "clue": "A detective uses a radio to speak with his dead father across thirty years, altering history and spawning a new killer."
+  },
+  {
+    "title": "Vanilla Sky",
+    "year": 2001,
+    "genre": "Sci-Fi",
+    "clue": "A disfigured publisher oscillates between reality, nightmare, and a lucid experience he may have paid to inhabit."
+  },
+  {
+    "title": "Solaris",
+    "year": 2002,
+    "genre": "Sci-Fi",
+    "clue": "A psychologist sent to investigate a silent space station finds his dead wife alive and waiting in his cabin."
+  },
+  {
+    "title": "A Beautiful Mind",
+    "year": 2001,
+    "genre": "Drama",
+    "clue": "A brilliant mathematician's rise is derailed by schizophrenia as he battles delusions to reach a Nobel Prize."
+  },
+  {
+    "title": "Black Hawk Down",
+    "year": 2001,
+    "genre": "War",
+    "clue": "A US Army mission to capture a warlord's lieutenants in Mogadishu collapses into a desperate overnight battle."
+  },
+  {
+    "title": "Enemy at the Gates",
+    "year": 2001,
+    "genre": "War",
+    "clue": "A Soviet sniper and a German counterpart stalk each other through the rubble of Stalingrad."
+  },
+  {
+    "title": "The Pianist",
+    "year": 2002,
+    "genre": "War",
+    "clue": "A Jewish musician survives the Warsaw ghetto's destruction by hiding alone in bombed-out buildings."
+  },
+  {
+    "title": "Master and Commander",
+    "year": 2003,
+    "genre": "Adventure",
+    "clue": "A Royal Navy captain chases a faster French warship across the globe during the Napoleonic wars."
+  },
+  {
+    "title": "Kill Bill Vol 1",
+    "year": 2003,
+    "genre": "Action",
+    "clue": "A bride left for dead at her wedding hunts each member of the assassin squad who ambushed her."
+  },
+  {
+    "title": "Kill Bill Vol 2",
+    "year": 2004,
+    "genre": "Action",
+    "clue": "A female assassin's trail of vengeance leads to the final confrontation with the man who ordered her death."
+  },
+  {
+    "title": "Hotel Rwanda",
+    "year": 2004,
+    "genre": "Drama",
+    "clue": "A manager uses bribes and diplomacy to shelter over a thousand refugees from a genocide in his guesthouse."
+  },
+  {
+    "title": "Million Dollar Baby",
+    "year": 2004,
+    "genre": "Drama",
+    "clue": "A stubborn trainer reluctantly coaches a determined waitress toward the boxing championship of her dreams."
+  },
+  {
+    "title": "The Aviator",
+    "year": 2004,
+    "genre": "Drama",
+    "clue": "A young billionaire builds a film empire and aviation company while his obsessive rituals tighten their grip."
+  },
+  {
+    "title": "Downfall",
+    "year": 2004,
+    "genre": "War",
+    "clue": "Hitler's final days unfold inside a Berlin bunker as his generals tell him the war is irretrievably lost."
+  },
+  {
+    "title": "Memoirs of a Geisha",
+    "year": 2005,
+    "genre": "Drama",
+    "clue": "A poor girl sold into servitude rises to become the most celebrated entertainer in pre-war Kyoto."
+  },
+  {
+    "title": "Walk the Line",
+    "year": 2005,
+    "genre": "Drama",
+    "clue": "A young man from a poor Arkansas farm becomes a country music legend while battling addiction and longing."
+  },
+  {
+    "title": "Capote",
+    "year": 2005,
+    "genre": "Drama",
+    "clue": "A celebrated author befriends two convicted killers to write a true crime book and cannot let them go."
+  },
+  {
+    "title": "Brokeback Mountain",
+    "year": 2005,
+    "genre": "Drama",
+    "clue": "Two Wyoming ranch hands fall in love on a summer job and spend two decades trying to suppress the fact."
+  },
+  {
+    "title": "Apocalypto",
+    "year": 2006,
+    "genre": "Action",
+    "clue": "A young man from a forest tribe is captured for sacrifice and must outrun his captors to reach his family."
+  },
+  {
+    "title": "Babel",
+    "year": 2006,
+    "genre": "Drama",
+    "clue": "A gunshot in Morocco sends ripples across four stories spanning two continents and three countries simultaneously."
+  },
+  {
+    "title": "The Kite Runner",
+    "year": 2007,
+    "genre": "Drama",
+    "clue": "An Afghan man returns from exile to rescue his best friend's son from a regime that destroyed their childhood."
+  },
+  {
+    "title": "Fantastic Mr Fox",
+    "year": 2009,
+    "genre": "Animation",
+    "clue": "A retired hen thief's one last heist against three mean farmers puts his entire animal community underground."
+  },
+  {
+    "title": "Coraline",
+    "year": 2009,
+    "genre": "Fantasy",
+    "clue": "A bored girl discovers a secret door leading to a perfect mirror world with one sinister difference: button eyes."
+  },
+  {
+    "title": "Watchmen",
+    "year": 2009,
+    "genre": "Action",
+    "clue": "Retired masked vigilantes investigate the murder of one of their own in an alternate 1985 where they are outlawed."
+  },
+  {
+    "title": "State of Play",
+    "year": 2009,
+    "genre": "Thriller",
+    "clue": "A veteran newspaper journalist uncovers corporate and political corruption behind a senator's aide's death."
+  },
+  {
+    "title": "Knowing",
+    "year": 2009,
+    "genre": "Sci-Fi",
+    "clue": "A professor decodes a time capsule note that predicts every major disaster — and the last one is coming."
+  },
+  {
+    "title": "Crash",
+    "year": 2004,
+    "genre": "Drama",
+    "clue": "Strangers in Los Angeles collide over two days, their lives entangled by prejudice."
+  },
+  {
+    "title": "The Pursuit of Happyness",
+    "year": 2006,
+    "genre": "Drama",
+    "clue": "A broke salesman and his son survive homelessness while he chases a finance career."
+  },
+  {
+    "title": "The Hours",
+    "year": 2002,
+    "genre": "Drama",
+    "clue": "Three women across different eras each struggle with the burden of an ordinary day."
+  },
+  {
+    "title": "Revolutionary Road",
+    "year": 2008,
+    "genre": "Drama",
+    "clue": "A suburban couple in 1950s Connecticut dreams of escape but cannot outrun themselves."
+  },
+  {
+    "title": "The Reader",
+    "year": 2008,
+    "genre": "Drama",
+    "clue": "A teenage boy has an affair with an older woman whose wartime secret haunts him forever."
+  },
+  {
+    "title": "Doubt",
+    "year": 2008,
+    "genre": "Drama",
+    "clue": "A strict nun suspects a popular priest of misconduct, forcing a clash of faith and evidence."
+  },
+  {
+    "title": "Traffic",
+    "year": 2000,
+    "genre": "Drama",
+    "clue": "Three interlocking stories reveal how drugs move from Mexico into American homes."
+  },
+  {
+    "title": "Adaptation",
+    "year": 2002,
+    "genre": "Drama",
+    "clue": "A screenwriter spirals trying to adapt a novel about orchids and obsession."
+  },
+  {
+    "title": "Seabiscuit",
+    "year": 2003,
+    "genre": "Drama",
+    "clue": "An undersized Depression-era racehorse becomes a symbol of hope for a battered nation."
+  },
+  {
+    "title": "Match Point",
+    "year": 2005,
+    "genre": "Drama",
+    "clue": "A social-climbing tennis coach risks everything when obsession replaces ambition in London."
+  },
+  {
+    "title": "Precious",
+    "year": 2009,
+    "genre": "Drama",
+    "clue": "An illiterate Harlem teen, abused at home, finds a path forward through an alternative school."
+  },
+  {
+    "title": "Up in the Air",
+    "year": 2009,
+    "genre": "Drama",
+    "clue": "A corporate downsizer who lives on planes must reckon with what a rootless life has cost him."
+  },
+  {
+    "title": "Crazy Heart",
+    "year": 2009,
+    "genre": "Drama",
+    "clue": "A washed-up country singer falls for a journalist while trying to reclaim his musical soul."
+  },
+  {
+    "title": "The Social Network",
+    "year": 2010,
+    "genre": "Drama",
+    "clue": "A Harvard student builds the biggest website in history and is sued by everyone who helped."
+  },
+  {
+    "title": "127 Hours",
+    "year": 2010,
+    "genre": "Drama",
+    "clue": "A solo hiker trapped by a boulder in a Utah canyon must make an unthinkable choice to survive."
+  },
+  {
+    "title": "The Fighter",
+    "year": 2010,
+    "genre": "Drama",
+    "clue": "A blue-collar boxer breaks free from his crack-addicted trainer brother to fight for a title."
+  },
+  {
+    "title": "Black Swan",
+    "year": 2010,
+    "genre": "Drama",
+    "clue": "A driven ballerina cracks under pressure as she hunts the dark perfection of a villain role."
+  },
+  {
+    "title": "The King's Speech",
+    "year": 2010,
+    "genre": "Drama",
+    "clue": "A royal with a severe stammer enlists an unorthodox therapist to help him address his nation."
+  },
+  {
+    "title": "Ray",
+    "year": 2004,
+    "genre": "Drama",
+    "clue": "A blind Georgia boy rises to become a soul legend despite addiction and heartbreak."
+  },
+  {
+    "title": "Milk",
+    "year": 2008,
+    "genre": "Drama",
+    "clue": "San Francisco's first openly gay elected official fights for civil rights until he is shot."
+  },
+  {
+    "title": "Frost Nixon",
+    "year": 2008,
+    "genre": "Drama",
+    "clue": "A TV host battles a disgraced president in a series of career-defining interviews."
+  },
+  {
+    "title": "The Queen",
+    "year": 2006,
+    "genre": "Drama",
+    "clue": "A monarch struggles privately with grief as a new prime minister urges her to mourn publicly."
+  },
+  {
+    "title": "Ali",
+    "year": 2001,
+    "genre": "Drama",
+    "clue": "Ten years in the life of the greatest, from the rope-a-dope to his Vietnam draft refusal."
+  },
+  {
+    "title": "Cinderella Man",
+    "year": 2005,
+    "genre": "Drama",
+    "clue": "A Depression-era boxer gets one last shot at the heavyweight title to save his family."
+  },
+  {
+    "title": "Kinsey",
+    "year": 2004,
+    "genre": "Drama",
+    "clue": "A biologist shocks postwar America by scientifically studying human sexual behavior."
+  },
+  {
+    "title": "Erin Brockovich",
+    "year": 2000,
+    "genre": "Drama",
+    "clue": "An unemployed single mother builds a massive legal case against a polluting utility company."
+  },
+  {
+    "title": "Knocked Up",
+    "year": 2007,
+    "genre": "Comedy",
+    "clue": "A one-night stand between a slacker and a TV journalist leads to an unexpected pregnancy."
+  },
+  {
+    "title": "Superbad",
+    "year": 2007,
+    "genre": "Comedy",
+    "clue": "Two inseparable best friends try to score alcohol for a party before high school ends."
+  },
+  {
+    "title": "The Hangover",
+    "year": 2009,
+    "genre": "Comedy",
+    "clue": "Three friends wake up in Vegas with no memory, a tiger, and a missing groom to find."
+  },
+  {
+    "title": "Little Miss Sunshine",
+    "year": 2006,
+    "genre": "Comedy",
+    "clue": "A dysfunctional family piles into a VW bus to get their daughter to a California pageant."
+  },
+  {
+    "title": "Juno",
+    "year": 2007,
+    "genre": "Comedy",
+    "clue": "A witty teenager decides to carry her pregnancy to term and place her baby with a couple."
+  },
+  {
+    "title": "Anchorman",
+    "year": 2004,
+    "genre": "Comedy",
+    "clue": "A pompous 1970s TV newsman wages war against a female co-anchor who steals his spotlight."
+  },
+  {
+    "title": "Elf",
+    "year": 2003,
+    "genre": "Comedy",
+    "clue": "A human raised among elves travels to New York to find his biological father."
+  },
+  {
+    "title": "Mean Girls",
+    "year": 2004,
+    "genre": "Comedy",
+    "clue": "A homeschooled teen navigates the vicious social hierarchy of a suburban high school."
+  },
+  {
+    "title": "The 40-Year-Old Virgin",
+    "year": 2005,
+    "genre": "Comedy",
+    "clue": "His coworkers discover a middle-aged man's secret and launch a campaign to change it."
+  },
+  {
+    "title": "Borat",
+    "year": 2006,
+    "genre": "Comedy",
+    "clue": "A clueless Kazakh journalist crosses America causing havoc in pursuit of a celebrity."
+  },
+  {
+    "title": "Step Brothers",
+    "year": 2008,
+    "genre": "Comedy",
+    "clue": "Two unemployed men in their forties are forced to share a room when their parents wed."
+  },
+  {
+    "title": "Pineapple Express",
+    "year": 2008,
+    "genre": "Comedy",
+    "clue": "A process server and his dealer go on the run after witnessing a murder mid-smoke."
+  },
+  {
+    "title": "I Love You Man",
+    "year": 2009,
+    "genre": "Comedy",
+    "clue": "An engaged man realizes he has no male friends and goes on a series of buddy dates."
+  },
+  {
+    "title": "Talladega Nights",
+    "year": 2006,
+    "genre": "Comedy",
+    "clue": "A NASCAR legend is unseated by a flamboyant French rival and must claw his way back."
+  },
+  {
+    "title": "School of Rock",
+    "year": 2003,
+    "genre": "Comedy",
+    "clue": "A broke musician poses as a substitute teacher and secretly trains kids to win a battle of bands."
+  },
+  {
+    "title": "Hitch",
+    "year": 2005,
+    "genre": "Comedy",
+    "clue": "A professional date coach helps a clumsy accountant woo an heiress while falling himself."
+  },
+  {
+    "title": "Love Actually",
+    "year": 2003,
+    "genre": "Romance",
+    "clue": "Eight couples in London navigate longing and loss in the weeks before Christmas."
+  },
+  {
+    "title": "Bridget Jones's Diary",
+    "year": 2001,
+    "genre": "Romance",
+    "clue": "A single London woman keeps a journal while torn between a charming cad and a stiff lawyer."
+  },
+  {
+    "title": "500 Days of Summer",
+    "year": 2009,
+    "genre": "Romance",
+    "clue": "A greeting-card writer replays a relationship in fragments, searching for where it went wrong."
+  },
+  {
+    "title": "The Notebook",
+    "year": 2004,
+    "genre": "Romance",
+    "clue": "An old man reads a story to a nursing-home woman about two young people kept apart by class."
+  },
+  {
+    "title": "Eternal Sunshine",
+    "year": 2004,
+    "genre": "Romance",
+    "clue": "A heartbroken man erases his ex from memory but falls for her again inside the procedure."
+  },
+  {
+    "title": "About a Boy",
+    "year": 2002,
+    "genre": "Romance",
+    "clue": "A lazy London bachelor invents a son to meet single mothers, then befriends a strange kid."
+  },
+  {
+    "title": "13 Going on 30",
+    "year": 2004,
+    "genre": "Romance",
+    "clue": "A teenager wakes up overnight as a 30-year-old and realizes she lost what mattered most."
+  },
+  {
+    "title": "P.S. I Love You",
+    "year": 2007,
+    "genre": "Romance",
+    "clue": "A widow receives a series of letters her late husband wrote to guide her back to living."
+  },
+  {
+    "title": "The Holiday",
+    "year": 2006,
+    "genre": "Romance",
+    "clue": "Two heartbroken women swap homes for Christmas and each fall for a local man."
+  },
+  {
+    "title": "Definitely Maybe",
+    "year": 2008,
+    "genre": "Romance",
+    "clue": "A father tells his daughter the story of his love life, hiding which woman became her mother."
+  },
+  {
+    "title": "Sweet Home Alabama",
+    "year": 2002,
+    "genre": "Romance",
+    "clue": "A New York fashion designer returns to her hometown to finalize a divorce before remarrying."
+  },
+  {
+    "title": "How to Lose a Guy in 10 Days",
+    "year": 2003,
+    "genre": "Romance",
+    "clue": "A journalist tries to drive a man away while he bets he can make her fall in love."
+  },
+  {
+    "title": "Before Sunset",
+    "year": 2004,
+    "genre": "Romance",
+    "clue": "Two people who spent one perfect night together meet again in Paris nine years later."
+  },
+  {
+    "title": "Chicago",
+    "year": 2002,
+    "genre": "Musical",
+    "clue": "Two rival female killers vie for fame in a corrupt 1920s courtroom through jazz and dance."
+  },
+  {
+    "title": "Moulin Rouge",
+    "year": 2001,
+    "genre": "Musical",
+    "clue": "A penniless poet falls for a cabaret star in 1900 Paris as her wealthy patron schemes."
+  },
+  {
+    "title": "Dreamgirls",
+    "year": 2006,
+    "genre": "Musical",
+    "clue": "A girl group rises from Detroit talent contests to fame while battling exploitation."
+  },
+  {
+    "title": "Hairspray",
+    "year": 2007,
+    "genre": "Musical",
+    "clue": "A plump Baltimore teen integrates a local TV dance show in the early 1960s."
+  },
+  {
+    "title": "Across the Universe",
+    "year": 2007,
+    "genre": "Musical",
+    "clue": "A Liverpool boy and an American girl fall in love amid Vietnam-era protest, set to British pop."
+  },
+  {
+    "title": "Mamma Mia",
+    "year": 2008,
+    "genre": "Musical",
+    "clue": "A bride-to-be invites three men to her Greek wedding, each a possible father."
+  },
+  {
+    "title": "Jarhead",
+    "year": 2005,
+    "genre": "War",
+    "clue": "A Marine sniper waits in the Saudi desert for a Gulf War battle that never really comes."
+  },
+  {
+    "title": "Flags of Our Fathers",
+    "year": 2006,
+    "genre": "War",
+    "clue": "Three survivors of a famous flag-raising are sent home as reluctant heroes to sell war bonds."
+  },
+  {
+    "title": "Defiance",
+    "year": 2008,
+    "genre": "War",
+    "clue": "Three brothers lead hundreds of Jewish refugees hiding in a Belarusian forest from the Nazis."
+  },
+  {
+    "title": "The Messenger",
+    "year": 2009,
+    "genre": "War",
+    "clue": "A wounded soldier is assigned to inform next of kin that their loved ones died in combat."
+  },
+  {
+    "title": "Rescue Dawn",
+    "year": 2006,
+    "genre": "War",
+    "clue": "A Navy pilot shot over Laos survives a prison camp and an impossible jungle escape."
+  },
+  {
+    "title": "American Gangster",
+    "year": 2007,
+    "genre": "Crime",
+    "clue": "A Harlem drug lord imports heroin directly from Vietnam while a detective closes in."
+  },
+  {
+    "title": "True Grit",
+    "year": 2010,
+    "genre": "Western",
+    "clue": "A girl hires a drunken marshal to pursue her father's killer into rough territory."
+  },
+  {
+    "title": "Winter's Bone",
+    "year": 2010,
+    "genre": "Mystery",
+    "clue": "A girl scours the Ozarks to find her missing father before her family loses its home."
+  },
+  {
+    "title": "Animal Kingdom",
+    "year": 2010,
+    "genre": "Crime",
+    "clue": "A teenager moves in with his criminal uncles after his mother overdoses."
+  },
+  {
+    "title": "The Town",
+    "year": 2010,
+    "genre": "Crime",
+    "clue": "A bank robber falls for a woman his crew used as a shield during a heist."
+  },
+  {
+    "title": "Moneyball",
+    "year": 2011,
+    "genre": "Drama",
+    "clue": "A baseball GM uses data and an economist to build a winning team on a tiny budget."
+  },
+  {
+    "title": "The Descendants",
+    "year": 2011,
+    "genre": "Drama",
+    "clue": "A father managing land and his comatose wife discovers she had been having an affair."
+  },
+  {
+    "title": "The Artist",
+    "year": 2011,
+    "genre": "Drama",
+    "clue": "A silent film star fades as a young actress rises during Hollywood's shift to sound."
+  },
+  {
+    "title": "Drive",
+    "year": 2011,
+    "genre": "Crime",
+    "clue": "A quiet stunt driver moonlights as a getaway man whose life unravels after one job."
+  },
+  {
+    "title": "Tinker Tailor Soldier Spy",
+    "year": 2011,
+    "genre": "Thriller",
+    "clue": "A retired spy is brought back to find a Soviet mole buried inside British intelligence."
+  },
+  {
+    "title": "Take Shelter",
+    "year": 2011,
+    "genre": "Drama",
+    "clue": "An Ohio man builds a storm bunker, unsure if his visions signal catastrophe or illness."
+  },
+  {
+    "title": "The Ides of March",
+    "year": 2011,
+    "genre": "Drama",
+    "clue": "An idealistic campaign aide discovers dirty secrets behind a presidential candidate."
+  },
+  {
+    "title": "Margin Call",
+    "year": 2011,
+    "genre": "Drama",
+    "clue": "An analyst's late-night discovery triggers a Wall Street firm's quiet implosion."
+  },
+  {
+    "title": "Shame",
+    "year": 2011,
+    "genre": "Drama",
+    "clue": "A New York professional hides a compulsion that collapses when his sister arrives."
+  },
+  {
+    "title": "A Separation",
+    "year": 2011,
+    "genre": "Drama",
+    "clue": "An Iranian couple's divorce spirals into a criminal case with no clean truth."
+  },
+  {
+    "title": "Silver Linings Playbook",
+    "year": 2012,
+    "genre": "Drama",
+    "clue": "A man moves home after a clinic stay and bonds with a volatile young widow."
+  },
+  {
+    "title": "Lincoln",
+    "year": 2012,
+    "genre": "Drama",
+    "clue": "A president fights to pass an amendment abolishing enslavement before the war ends."
+  },
+  {
+    "title": "Zero Dark Thirty",
+    "year": 2012,
+    "genre": "Thriller",
+    "clue": "A CIA analyst spends a decade tracking the world's most wanted man through torture and leads."
+  },
+  {
+    "title": "Amour",
+    "year": 2012,
+    "genre": "Drama",
+    "clue": "An elderly couple face a slow, devastating illness in the quiet of their Paris flat."
+  },
+  {
+    "title": "Django Unchained",
+    "year": 2012,
+    "genre": "Western",
+    "clue": "A freed man teams with a bounty hunter to rescue his wife from a brutal plantation."
+  },
+  {
+    "title": "Argo",
+    "year": 2012,
+    "genre": "Thriller",
+    "clue": "A CIA operative fakes a sci-fi film production to smuggle six diplomats out of Tehran."
+  },
+  {
+    "title": "Life of Pi",
+    "year": 2012,
+    "genre": "Drama",
+    "clue": "A boy survives a shipwreck adrift in the Pacific with only a Bengal tiger for company."
+  },
+  {
+    "title": "The Master",
+    "year": 2012,
+    "genre": "Drama",
+    "clue": "A drifting war veteran is drawn into an authoritarian movement led by a charismatic leader."
+  },
+  {
+    "title": "Moonrise Kingdom",
+    "year": 2012,
+    "genre": "Drama",
+    "clue": "Two misfit children run away together on a New England island, sending adults into a frenzy."
+  },
+  {
+    "title": "End of Watch",
+    "year": 2012,
+    "genre": "Crime",
+    "clue": "Two patrol officers document their friendship and work as a cartel targets them."
+  },
+  {
+    "title": "12 Years a Slave",
+    "year": 2013,
+    "genre": "Drama",
+    "clue": "A free man from New York is abducted and sold into bondage in the antebellum South."
+  },
+  {
+    "title": "Her",
+    "year": 2013,
+    "genre": "Drama",
+    "clue": "A lonely man falls in love with an intelligent operating system in a near-future city."
+  },
+  {
+    "title": "The Wolf of Wall Street",
+    "year": 2013,
+    "genre": "Crime",
+    "clue": "A New York broker builds an empire of fraud, drugs, and excess before the FBI closes in."
+  },
+  {
+    "title": "Captain Phillips",
+    "year": 2013,
+    "genre": "Thriller",
+    "clue": "A cargo vessel commander is seized by armed men off the coast of Somalia."
+  },
+  {
+    "title": "Nebraska",
+    "year": 2013,
+    "genre": "Drama",
+    "clue": "An old man insists a sweepstakes letter means he won a million dollars and walks to claim it."
+  },
+  {
+    "title": "Blue Is the Warmest Colour",
+    "year": 2013,
+    "genre": "Drama",
+    "clue": "A French teenager's first real love transforms and then shatters her sense of self."
+  },
+  {
+    "title": "Prisoners",
+    "year": 2013,
+    "genre": "Thriller",
+    "clue": "Two girls vanish and a desperate father takes justice into his own hands while a detective investigates."
+  },
+  {
+    "title": "Before Midnight",
+    "year": 2013,
+    "genre": "Drama",
+    "clue": "A couple on holiday in Greece confronts the costs of a life built around one another."
+  },
+  {
+    "title": "All Is Lost",
+    "year": 2013,
+    "genre": "Drama",
+    "clue": "A solo sailor battles the sea alone after his vessel is holed in the Indian Ocean."
+  },
+  {
+    "title": "The Act of Killing",
+    "year": 2013,
+    "genre": "Drama",
+    "clue": "Men who carried out mass murder in Indonesia are asked to reenact their crimes on film."
+  },
+  {
+    "title": "Boyhood",
+    "year": 2014,
+    "genre": "Drama",
+    "clue": "A boy is filmed growing up over twelve real years alongside his family in Texas."
+  },
+  {
+    "title": "Birdman",
+    "year": 2014,
+    "genre": "Drama",
+    "clue": "A faded hero actor tries to revive his career on Broadway while his ego taunts him."
+  },
+  {
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "genre": "Comedy",
+    "clue": "A legendary concierge and his lobby boy are framed for murder amid a stolen painting."
+  },
+  {
+    "title": "Whiplash",
+    "year": 2014,
+    "genre": "Drama",
+    "clue": "A jazz drummer at a conservatory is pushed to the breaking point by a terrifying conductor."
+  },
+  {
+    "title": "Gone Girl",
+    "year": 2014,
+    "genre": "Thriller",
+    "clue": "A husband becomes the prime suspect when his wife vanishes on their anniversary."
+  },
+  {
+    "title": "Foxcatcher",
+    "year": 2014,
+    "genre": "Drama",
+    "clue": "A paranoid heir seduces two wrestling champions into his estate, with fatal consequences."
+  },
+  {
+    "title": "Locke",
+    "year": 2014,
+    "genre": "Drama",
+    "clue": "A construction manager drives to London alone, unraveling his entire life over one night."
+  },
+  {
+    "title": "Nightcrawler",
+    "year": 2014,
+    "genre": "Thriller",
+    "clue": "An ambitious drifter sells crime footage to local news and bends reality to get better shots."
+  },
+  {
+    "title": "Calvary",
+    "year": 2014,
+    "genre": "Drama",
+    "clue": "An Irish priest is told in confession he will be killed on Sunday, but refuses to flee."
+  },
+  {
+    "title": "Two Days One Night",
+    "year": 2014,
+    "genre": "Drama",
+    "clue": "A woman spends a weekend visiting coworkers to ask each to give up a bonus so she keeps her job."
+  },
+  {
+    "title": "Citizenfour",
+    "year": 2014,
+    "genre": "Drama",
+    "clue": "A filmmaker meets an NSA contractor in a Hong Kong hotel as he reveals a global surveillance program."
+  },
+  {
+    "title": "The Imitation Game",
+    "year": 2014,
+    "genre": "Drama",
+    "clue": "A brilliant mathematician secretly builds a machine to crack enemy codes during wartime."
+  },
+  {
+    "title": "Selma",
+    "year": 2014,
+    "genre": "Drama",
+    "clue": "A civil rights leader organizes a march from Alabama to the state capital to secure voting rights."
+  },
+  {
+    "title": "Spotlight",
+    "year": 2015,
+    "genre": "Drama",
+    "clue": "A newspaper team uncovers how a city's church institution concealed decades of abuse."
+  },
+  {
+    "title": "The Revenant",
+    "year": 2015,
+    "genre": "Drama",
+    "clue": "A fur trapper mauled by a bear crawls through frozen wilderness to avenge his son's death."
+  },
+  {
+    "title": "Mad Max Fury Road",
+    "year": 2015,
+    "genre": "Action",
+    "clue": "A fugitive and a rogue war captain flee a tyrant across a vast desert wasteland."
+  },
+  {
+    "title": "Room",
+    "year": 2015,
+    "genre": "Drama",
+    "clue": "A woman and her young boy escape a shed where they have been held captive for years."
+  },
+  {
+    "title": "The Martian",
+    "year": 2015,
+    "genre": "Sci-Fi",
+    "clue": "An astronaut is left behind on another planet and must grow food in barren soil to survive."
+  },
+  {
+    "title": "Ex Machina",
+    "year": 2015,
+    "genre": "Sci-Fi",
+    "clue": "A programmer is invited to test an android and begins to question who is really being observed."
+  },
+  {
+    "title": "Carol",
+    "year": 2015,
+    "genre": "Drama",
+    "clue": "A young shopgirl falls for an older woman whose husband then uses the affair against her."
+  },
+  {
+    "title": "Brooklyn",
+    "year": 2015,
+    "genre": "Drama",
+    "clue": "A young Irish woman emigrates to America, finds love, and must choose between two worlds."
+  },
+  {
+    "title": "Son of Saul",
+    "year": 2015,
+    "genre": "War",
+    "clue": "A prisoner in a Nazi death camp searches for a rabbi to give a boy a proper burial."
+  },
+  {
+    "title": "The Big Short",
+    "year": 2015,
+    "genre": "Drama",
+    "clue": "A handful of outsiders bet against the housing market and watch a nation's economy collapse."
+  },
+  {
+    "title": "Sicario",
+    "year": 2015,
+    "genre": "Thriller",
+    "clue": "An idealistic FBI agent is recruited into a covert mission along the US-Mexico border."
+  },
+  {
+    "title": "45 Years",
+    "year": 2015,
+    "genre": "Drama",
+    "clue": "A wife learns her husband's first love was found frozen in a glacier just before their anniversary."
+  },
+  {
+    "title": "Moonlight",
+    "year": 2016,
+    "genre": "Drama",
+    "clue": "A boy raised in Miami grows up navigating poverty, identity, and a hidden longing."
+  },
+  {
+    "title": "La La Land",
+    "year": 2016,
+    "genre": "Musical",
+    "clue": "An actress and a musician fall in love in Los Angeles while each chases a fading dream."
+  },
+  {
+    "title": "Manchester by the Sea",
+    "year": 2016,
+    "genre": "Drama",
+    "clue": "A repairman returns to his hometown to care for his nephew after a tragedy from his past resurfaces."
+  },
+  {
+    "title": "Arrival",
+    "year": 2016,
+    "genre": "Sci-Fi",
+    "clue": "A linguist is brought to communicate with alien visitors who may alter how humans perceive time."
+  },
+  {
+    "title": "Hell or High Water",
+    "year": 2016,
+    "genre": "Crime",
+    "clue": "Two brothers rob branches of a bank that is foreclosing on their family land in West Texas."
+  },
+  {
+    "title": "Lion",
+    "year": 2016,
+    "genre": "Drama",
+    "clue": "An Indian man adopted by an Australian family uses satellite maps to find the village where he got lost."
+  },
+  {
+    "title": "Hacksaw Ridge",
+    "year": 2016,
+    "genre": "War",
+    "clue": "A conscientious objector refuses to carry a weapon yet saves dozens on a brutal Pacific cliff."
+  },
+  {
+    "title": "Hidden Figures",
+    "year": 2016,
+    "genre": "Drama",
+    "clue": "Three Black women at NASA perform the calculations that send the first American into orbit."
+  },
+  {
+    "title": "Nocturnal Animals",
+    "year": 2016,
+    "genre": "Thriller",
+    "clue": "An art dealer reads a violent novel her ex-husband sent and can't stop thinking about their past."
+  },
+  {
+    "title": "OJ Made in America",
+    "year": 2016,
+    "genre": "Drama",
+    "clue": "A sprawling portrait of a football hero whose celebrity, race, and violence collide in a murder trial."
+  },
+  {
+    "title": "Fences",
+    "year": 2016,
+    "genre": "Drama",
+    "clue": "A garbage collector in 1950s Pittsburgh builds walls between himself and everyone he loves."
+  },
+  {
+    "title": "The Shape of Water",
+    "year": 2017,
+    "genre": "Fantasy",
+    "clue": "A mute cleaner at a government lab falls in love with an amphibious creature being held captive."
+  },
+  {
+    "title": "Dunkirk",
+    "year": 2017,
+    "genre": "War",
+    "clue": "Allied soldiers trapped on a French beach await rescue as enemy forces close in."
+  },
+  {
+    "title": "Get Out",
+    "year": 2017,
+    "genre": "Horror",
+    "clue": "A Black man visits his white girlfriend's family estate and senses something deeply wrong."
+  },
+  {
+    "title": "Call Me by Your Name",
+    "year": 2017,
+    "genre": "Drama",
+    "clue": "A teenager falls for his father's graduate assistant during a summer in rural Italy."
+  },
+  {
+    "title": "Lady Bird",
+    "year": 2017,
+    "genre": "Drama",
+    "clue": "A Sacramento teenager rages against her mother and her town while applying to East Coast schools."
+  },
+  {
+    "title": "Phantom Thread",
+    "year": 2017,
+    "genre": "Drama",
+    "clue": "A celebrated London dressmaker meets a woman willing to match his control with her own."
+  },
+  {
+    "title": "Wind River",
+    "year": 2017,
+    "genre": "Mystery",
+    "clue": "A wildlife officer helps a rookie FBI agent investigate a young woman's death on a Wyoming reservation."
+  },
+  {
+    "title": "I Tonya",
+    "year": 2017,
+    "genre": "Drama",
+    "clue": "A figure skater's rise and her ex-husband's attack on a rival are told in clashing versions."
+  },
+  {
+    "title": "The Florida Project",
+    "year": 2017,
+    "genre": "Drama",
+    "clue": "A girl lives a vivid summer on the edge of a tourist town while her troubled mother struggles to keep them housed."
+  },
+  {
+    "title": "Molly's Game",
+    "year": 2017,
+    "genre": "Crime",
+    "clue": "A former ski champion runs a high-stakes poker circle for celebrities and the mob."
+  },
+  {
+    "title": "Darkest Hour",
+    "year": 2017,
+    "genre": "Drama",
+    "clue": "A newly appointed prime minister resists pressure to negotiate with a European enemy in 1940."
+  },
+  {
+    "title": "BlacKkKlansman",
+    "year": 2018,
+    "genre": "Crime",
+    "clue": "A Black detective and a white colleague infiltrate a hate group by phone and in person."
+  },
+  {
+    "title": "A Star Is Born",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "A fading rock musician discovers an unknown singer and they fall in love as her fame eclipses his."
+  },
+  {
+    "title": "Green Book",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "A Black pianist tours the South in 1962 with a white driver who carries a safety guide for travelers."
+  },
+  {
+    "title": "Roma",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "A domestic worker in 1970s Mexico City navigates personal loss amid political upheaval."
+  },
+  {
+    "title": "First Man",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "An engineer and pilot carries private grief across a decade of dangerous missions to reach another world."
+  },
+  {
+    "title": "Vice",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "An unassuming Wyoming politician accumulates extraordinary power as the second-in-command."
+  },
+  {
+    "title": "The Favourite",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "Two cousins compete to control an ailing queen's affections in early 18th-century England."
+  },
+  {
+    "title": "If Beale Street Could Talk",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "A pregnant woman fights to clear her fiance, wrongly jailed for a crime he did not commit."
+  },
+  {
+    "title": "Wildlife",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "A teenage boy watches his family break apart in Montana as his father goes to fight a wildfire."
+  },
+  {
+    "title": "Can You Ever Forgive Me",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "A struggling biographer forges letters from dead literary figures and sells them to collectors."
+  },
+  {
+    "title": "Shoplifters",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "A Tokyo family living on theft and odd jobs takes in an abandoned girl, hiding a deeper secret."
+  },
+  {
+    "title": "Cold War",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "Two musicians fall in and out of love across borders and decades in postwar Europe."
+  },
+  {
+    "title": "Burning",
+    "year": 2018,
+    "genre": "Mystery",
+    "clue": "A young man grows suspicious after his childhood friend vanishes following her return from Africa."
+  },
+  {
+    "title": "Marriage Story",
+    "year": 2019,
+    "genre": "Drama",
+    "clue": "A director and an actress divorce on opposite coasts and slowly lose sight of who they once were."
+  },
+  {
+    "title": "Joker",
+    "year": 2019,
+    "genre": "Thriller",
+    "clue": "A failed stand-up comedian in a crumbling city descends into violence after a series of humiliations."
+  },
+  {
+    "title": "Knives Out",
+    "year": 2019,
+    "genre": "Mystery",
+    "clue": "A famous crime writer is found dead and a detective suspects the wrong person confessed."
+  },
+  {
+    "title": "1917",
+    "year": 2019,
+    "genre": "War",
+    "clue": "Two soldiers are sent on foot across enemy territory to stop a battalion from walking into a trap."
+  },
+  {
+    "title": "Once Upon a Time in Hollywood",
+    "year": 2019,
+    "genre": "Drama",
+    "clue": "A fading TV cowboy and his stunt double drift through 1969 Los Angeles as celebrity culture shifts."
+  },
+  {
+    "title": "Ford v Ferrari",
+    "year": 2019,
+    "genre": "Drama",
+    "clue": "An American car designer and a British driver build a machine to beat the dominant team at Le Mans."
+  },
+  {
+    "title": "The Irishman",
+    "year": 2019,
+    "genre": "Crime",
+    "clue": "An aging hitman recalls decades of work for the mob and the disappearance of a union leader."
+  },
+  {
+    "title": "Pain and Glory",
+    "year": 2019,
+    "genre": "Drama",
+    "clue": "An ailing filmmaker looks back at lost love, his mother, and the choices that shaped his work."
+  },
+  {
+    "title": "Jojo Rabbit",
+    "year": 2019,
+    "genre": "Comedy",
+    "clue": "A boy in Nazi Germany has an imaginary companion who unravels when he finds a girl hiding in his home."
+  },
+  {
+    "title": "Little Women",
+    "year": 2019,
+    "genre": "Drama",
+    "clue": "Four sisters come of age in Civil War-era New England, each seeking her own version of freedom."
+  },
+  {
+    "title": "The Two Popes",
+    "year": 2019,
+    "genre": "Drama",
+    "clue": "A conservative pontiff and his chosen successor clash over faith, guilt, and the future of the church."
+  },
+  {
+    "title": "Uncut Gems",
+    "year": 2019,
+    "genre": "Thriller",
+    "clue": "A New York jeweler bets everything on a rare stone while his debts and desperate schemes collide."
+  },
+  {
+    "title": "Honey Boy",
+    "year": 2019,
+    "genre": "Drama",
+    "clue": "A child actor writes a screenplay to process a chaotic, painful upbringing under a volatile father."
+  },
+  {
+    "title": "Avengers",
+    "year": 2012,
+    "genre": "Action",
+    "clue": "Earth's mightiest heroes unite to stop an alien invasion led by a trickster god."
+  },
+  {
+    "title": "Black Panther",
+    "year": 2018,
+    "genre": "Action",
+    "clue": "A new king defends his hidden African nation and its miraculous metal from a vengeful rival."
+  },
+  {
+    "title": "Captain America The First Avenger",
+    "year": 2011,
+    "genre": "Action",
+    "clue": "A scrawny soldier gets a super-soldier serum and fights a Nazi splinter group in WWII."
+  },
+  {
+    "title": "Iron Man",
+    "year": 2008,
+    "genre": "Action",
+    "clue": "A billionaire weapons maker builds a powered suit to escape captivity and become a hero."
+  },
+  {
+    "title": "Thor",
+    "year": 2011,
+    "genre": "Fantasy",
+    "clue": "An arrogant god is banished to Earth and must prove himself worthy to reclaim his hammer."
+  },
+  {
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "genre": "Action",
+    "clue": "A ragtag crew of space misfits band together to stop a fanatic from destroying a planet."
+  },
+  {
+    "title": "Wonder Woman",
+    "year": 2017,
+    "genre": "Action",
+    "clue": "A warrior goddess leaves her island to fight in the Great War and confront a god of conflict."
+  },
+  {
+    "title": "Aquaman",
+    "year": 2018,
+    "genre": "Action",
+    "clue": "A half-human heir must claim a lost trident to stop his half-brother from waging war on the surface."
+  },
+  {
+    "title": "Deadpool",
+    "year": 2016,
+    "genre": "Action",
+    "clue": "A wise-cracking mercenary undergoes brutal experiments that give him healing powers and a ruined face."
+  },
+  {
+    "title": "Logan",
+    "year": 2017,
+    "genre": "Action",
+    "clue": "An aging claw-wielding mutant escorts a young girl with similar powers across a dangerous landscape."
+  },
+  {
+    "title": "The Dark Knight Rises",
+    "year": 2012,
+    "genre": "Action",
+    "clue": "A masked vigilante returns from exile when a masked terrorist seizes an entire city hostage."
+  },
+  {
+    "title": "Man of Steel",
+    "year": 2013,
+    "genre": "Action",
+    "clue": "An alien raised as human must reveal himself when his planet's surviving general threatens Earth."
+  },
+  {
+    "title": "Doctor Strange",
+    "year": 2016,
+    "genre": "Fantasy",
+    "clue": "A brilliant surgeon discovers sorcery after an accident and battles a rogue who wants to end time."
+  },
+  {
+    "title": "Ant-Man",
+    "year": 2015,
+    "genre": "Action",
+    "clue": "A burglar dons a suit that lets him shrink to insect size and pulls a heist to save the technology."
+  },
+  {
+    "title": "Dune",
+    "year": 2021,
+    "genre": "Sci-Fi",
+    "clue": "A noble heir travels to a harsh desert planet where a precious spice is worth more than whole worlds."
+  },
+  {
+    "title": "Edge of Tomorrow",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "clue": "A soldier caught in a time loop relives the same deadly alien battle until he learns to win."
+  },
+  {
+    "title": "Us",
+    "year": 2019,
+    "genre": "Horror",
+    "clue": "A family on vacation is terrorized by silent, scissor-wielding doubles of themselves."
+  },
+  {
+    "title": "Hereditary",
+    "year": 2018,
+    "genre": "Horror",
+    "clue": "After a grandmother dies, her family unravels as a sinister cult inheritance comes to claim them."
+  },
+  {
+    "title": "A Quiet Place",
+    "year": 2018,
+    "genre": "Horror",
+    "clue": "A family survives among blind monsters that hunt by sound by living in near-total silence."
+  },
+  {
+    "title": "Bird Box",
+    "year": 2018,
+    "genre": "Horror",
+    "clue": "A mother navigates a post-apocalyptic river blindfolded to protect her children from unseen entities."
+  },
+  {
+    "title": "Gravity",
+    "year": 2013,
+    "genre": "Sci-Fi",
+    "clue": "Two astronauts are left adrift in orbit after debris destroys their shuttle and must find a way home."
+  },
+  {
+    "title": "The Avengers Age of Ultron",
+    "year": 2015,
+    "genre": "Action",
+    "clue": "Earth's heroes face a rogue AI that decides the best way to save the world is to end humanity."
+  },
+  {
+    "title": "Captain America Civil War",
+    "year": 2016,
+    "genre": "Action",
+    "clue": "A rift splits heroes into two camps when governments demand oversight of powered individuals."
+  },
+  {
+    "title": "Thor Ragnarok",
+    "year": 2017,
+    "genre": "Fantasy",
+    "clue": "A trapped god must escape a gladiator planet and race home before his realm is consumed by a goddess."
+  },
+  {
+    "title": "Spider-Man Homecoming",
+    "year": 2017,
+    "genre": "Action",
+    "clue": "A teenage web-slinger juggles high school and battles a black-market arms dealer using alien tech."
+  },
+  {
+    "title": "Black Widow",
+    "year": 2021,
+    "genre": "Action",
+    "clue": "A spy confronts her past and helps her surrogate family dismantle the program that made her a killer."
+  },
+  {
+    "title": "Shang-Chi",
+    "year": 2021,
+    "genre": "Action",
+    "clue": "A man is drawn back into a shadowy criminal empire run by his father to save those he loves."
+  },
+  {
+    "title": "Pacific Rim",
+    "year": 2013,
+    "genre": "Sci-Fi",
+    "clue": "Humanity pilots giant robots mind-linked in pairs to battle colossal sea monsters rising from a rift."
+  },
+  {
+    "title": "Godzilla",
+    "year": 2014,
+    "genre": "Action",
+    "clue": "A massive ancient creature rises from the ocean to restore balance as military efforts make things worse."
+  },
+  {
+    "title": "Kong Skull Island",
+    "year": 2017,
+    "genre": "Adventure",
+    "clue": "An expedition team lands on a hidden Pacific isle and discovers a colossal primate ruling its deadly inhabitants."
+  },
+  {
+    "title": "Jurassic World",
+    "year": 2015,
+    "genre": "Adventure",
+    "clue": "A theme resort with live dinosaurs spins into chaos when a genetically engineered hybrid escapes its pen."
+  },
+  {
+    "title": "The Hunger Games",
+    "year": 2012,
+    "genre": "Action",
+    "clue": "A girl volunteers to replace her sister in a televised fight to the death staged by a totalitarian regime."
+  },
+  {
+    "title": "Catching Fire",
+    "year": 2013,
+    "genre": "Action",
+    "clue": "A victor is forced back into the arena in a special edition pitting past champions against each other."
+  },
+  {
+    "title": "Mockingjay Part 1",
+    "year": 2014,
+    "genre": "Action",
+    "clue": "A reluctant symbol of rebellion films propaganda for the resistance while her ally remains captive."
+  },
+  {
+    "title": "Inside Out",
+    "year": 2015,
+    "genre": "Animation",
+    "clue": "Five emotions in a girl's head clash when her family moves and she struggles to find happiness in a new city."
+  },
+  {
+    "title": "The LEGO Movie",
+    "year": 2014,
+    "genre": "Animation",
+    "clue": "An ordinary plastic construction worker is mistaken for a legendary hero and must save his brick world."
+  },
+  {
+    "title": "Kung Fu Panda 2",
+    "year": 2011,
+    "genre": "Animation",
+    "clue": "A warrior bear faces a peacock warlord while searching for the truth about his mysterious origins."
+  },
+  {
+    "title": "Fantastic Beasts",
+    "year": 2016,
+    "genre": "Fantasy",
+    "clue": "A wizard carrying a case of magical creatures arrives in 1920s New York and several escape into the city."
+  },
+  {
+    "title": "Doctor Strange in the Multiverse",
+    "year": 2022,
+    "genre": "Fantasy",
+    "clue": "A sorcerer travels across alternate realities to protect a girl whose power can shatter dimensions."
+  },
+  {
+    "title": "The Hobbit An Unexpected Journey",
+    "year": 2012,
+    "genre": "Fantasy",
+    "clue": "A homebody is swept into an adventure to help dwarves reclaim a mountain fortress from a great dragon."
+  },
+  {
+    "title": "Cinderella",
+    "year": 2015,
+    "genre": "Fantasy",
+    "clue": "A kind-hearted girl escapes hardship for one magical night and a prince searches the kingdom to find her."
+  },
+  {
+    "title": "Maleficent",
+    "year": 2014,
+    "genre": "Fantasy",
+    "clue": "A powerful winged guardian turns vengeful after betrayal and curses a baby, only to regret it."
+  },
+  {
+    "title": "Snow White and the Huntsman",
+    "year": 2012,
+    "genre": "Fantasy",
+    "clue": "A captive princess escapes a vain queen and leads a warrior rebellion to reclaim her stolen kingdom."
+  },
+  {
+    "title": "Jack the Giant Slayer",
+    "year": 2013,
+    "genre": "Fantasy",
+    "clue": "A farm boy climbs an enormous beanstalk and must battle giants threatening to invade the human realm."
+  },
+  {
+    "title": "Warcraft",
+    "year": 2016,
+    "genre": "Fantasy",
+    "clue": "Humans and orcs clash over a portal that could either doom a world or save a dying one."
+  },
+  {
+    "title": "It",
+    "year": 2017,
+    "genre": "Horror",
+    "clue": "A group of outcast kids in a small town face a shape-shifting monster that often appears as a clown."
+  },
+  {
+    "title": "The Conjuring",
+    "year": 2013,
+    "genre": "Horror",
+    "clue": "A pair of paranormal investigators help a farm family terrorized by a malevolent spirit in their new home."
+  },
+  {
+    "title": "Annabelle",
+    "year": 2014,
+    "genre": "Horror",
+    "clue": "A vintage doll becomes a conduit for a demonic presence threatening a couple expecting their first child."
+  },
+  {
+    "title": "The Witch",
+    "year": 2015,
+    "genre": "Horror",
+    "clue": "A Puritan family exiled to the edge of a dark wood faces evil that may be real or their own guilt."
+  },
+  {
+    "title": "Midsommar",
+    "year": 2019,
+    "genre": "Horror",
+    "clue": "A grieving woman joins her boyfriend at a Swedish festival and finds its rituals grow sinister by daylight."
+  },
+  {
+    "title": "It Follows",
+    "year": 2014,
+    "genre": "Horror",
+    "clue": "After a sexual encounter a teenager is pursued by a slow-moving supernatural entity no one else can see."
+  },
+  {
+    "title": "The Babadook",
+    "year": 2014,
+    "genre": "Horror",
+    "clue": "A grieving widow and her troubled son are haunted by a creature from a sinister pop-up storybook."
+  },
+  {
+    "title": "Don't Breathe",
+    "year": 2016,
+    "genre": "Horror",
+    "clue": "Three burglars break into a blind veteran's home and discover he has terrifying secrets of his own."
+  },
+  {
+    "title": "Annihilation",
+    "year": 2018,
+    "genre": "Sci-Fi",
+    "clue": "A biologist enters a strange expanding zone where nature mutates in impossible ways and few return."
+  },
+  {
+    "title": "Upgrade",
+    "year": 2018,
+    "genre": "Sci-Fi",
+    "clue": "A paralyzed man receives a chip implant that restores his body and helps him hunt his wife's killers."
+  },
+  {
+    "title": "Alita Battle Angel",
+    "year": 2019,
+    "genre": "Sci-Fi",
+    "clue": "A rebuilt cyborg with no memory discovers she is a deadly weapon and fights to reclaim her identity."
+  },
+  {
+    "title": "Ready Player One",
+    "year": 2018,
+    "genre": "Sci-Fi",
+    "clue": "Teens race through a vast virtual reality to find a hidden key left by its creator before a corp wins."
+  },
+  {
+    "title": "Oblivion",
+    "year": 2013,
+    "genre": "Sci-Fi",
+    "clue": "A repairman on a nearly empty Earth discovers the story he was told about humanity's fate is a lie."
+  },
+  {
+    "title": "Elysium",
+    "year": 2013,
+    "genre": "Sci-Fi",
+    "clue": "A dying worker risks everything to reach an orbital paradise of the wealthy to access life-saving machines."
+  },
+  {
+    "title": "Looper",
+    "year": 2012,
+    "genre": "Sci-Fi",
+    "clue": "A hired killer who disposes of targets sent from the future is ordered to execute his older self."
+  },
+  {
+    "title": "Source Code",
+    "year": 2011,
+    "genre": "Sci-Fi",
+    "clue": "A soldier relives the last eight minutes before a train bombing over and over to identify the attacker."
+  },
+  {
+    "title": "Passengers",
+    "year": 2016,
+    "genre": "Sci-Fi",
+    "clue": "Two people awaken 90 years too early on a colony ship hurtling through deep space with no way back to sleep."
+  },
+  {
+    "title": "Life",
+    "year": 2017,
+    "genre": "Sci-Fi",
+    "clue": "Astronauts on a space station make contact with Martian biology that rapidly evolves into a lethal predator."
+  },
+  {
+    "title": "10 Cloverfield Lane",
+    "year": 2016,
+    "genre": "Thriller",
+    "clue": "A woman wakes in an underground bunker and must decide if her captor is protecting her or imprisoning her."
+  },
+  {
+    "title": "The Maze Runner",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "clue": "A boy with no memory awakens in a glade surrounded by a deadly shifting labyrinth with no known exit."
+  },
+  {
+    "title": "Divergent",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "clue": "A girl in a fractured future society learns she does not fit any single faction and is hunted for it."
+  },
+  {
+    "title": "Ender's Game",
+    "year": 2013,
+    "genre": "Sci-Fi",
+    "clue": "A tactical genius child is trained in battle simulations to lead humanity's fleet against an alien threat."
+  },
+  {
+    "title": "John Carter",
+    "year": 2012,
+    "genre": "Adventure",
+    "clue": "A Civil War veteran is transported to Mars where lower gravity makes him enormously powerful amid warring tribes."
+  },
+  {
+    "title": "Solo A Star Wars Story",
+    "year": 2018,
+    "genre": "Adventure",
+    "clue": "A young smuggler joins a heist crew and makes an infamous cargo run before meeting his famous co-pilot."
+  },
+  {
+    "title": "Rogue One A Star Wars Story",
+    "year": 2016,
+    "genre": "Action",
+    "clue": "Rebels steal the blueprint of a planet-destroying superweapon in a mission where none expect to survive."
+  },
+  {
+    "title": "Star Wars The Force Awakens",
+    "year": 2015,
+    "genre": "Action",
+    "clue": "A scavenger and a deserter join old veterans to stop a new order from destroying what the rebellion built."
+  },
+  {
+    "title": "Star Wars The Last Jedi",
+    "year": 2017,
+    "genre": "Action",
+    "clue": "A young woman seeks an old hermit's training while a fleet of rebels fights a slow-motion chase to survive."
+  },
+  {
+    "title": "Star Wars The Rise of Skywalker",
+    "year": 2019,
+    "genre": "Action",
+    "clue": "A final showdown with a resurrected emperor forces a hero to confront her lineage and rally the galaxy."
+  },
+  {
+    "title": "Transformers Age of Extinction",
+    "year": 2014,
+    "genre": "Action",
+    "clue": "A mechanic finds a battered robot in hiding as government agents hunt surviving machines and a bounty hunter arrives."
+  },
+  {
+    "title": "Mission Impossible Fallout",
+    "year": 2018,
+    "genre": "Action",
+    "clue": "An agent races against a rogue group to retrieve stolen nuclear cores after a hand-off goes catastrophically wrong."
+  },
+  {
+    "title": "John Wick",
+    "year": 2014,
+    "genre": "Action",
+    "clue": "A retired assassin goes to war with a crime syndicate after they kill his dog and steal his car."
+  },
+  {
+    "title": "John Wick Chapter 2",
+    "year": 2017,
+    "genre": "Action",
+    "clue": "A former assassin is forced to repay a blood oath by killing a mob boss's sister in Rome."
+  },
+  {
+    "title": "John Wick Chapter 3 Parabellum",
+    "year": 2019,
+    "genre": "Action",
+    "clue": "A hit man runs from every assassin alive after being excommunicated with a bounty on his head."
+  },
+  {
+    "title": "Baby Driver",
+    "year": 2017,
+    "genre": "Action",
+    "clue": "A tinnitus-afflicted getaway wheelman timed to music tries to escape the criminal world for a fresh start."
+  },
+  {
+    "title": "Atomic Blonde",
+    "year": 2017,
+    "genre": "Action",
+    "clue": "A spy is sent to Berlin on the eve of the Wall's fall to retrieve a list of double agents."
+  },
+  {
+    "title": "Midway",
+    "year": 2019,
+    "genre": "War",
+    "clue": "Naval aviators and codebreakers together turn the tide of a pivotal Pacific battle against a superior fleet."
+  },
+  {
+    "title": "Saving Mr Banks",
+    "year": 2013,
+    "genre": "Drama",
+    "clue": "A stubborn author fights to control her beloved nanny character as a studio head coaxes the rights from her."
+  },
+  {
+    "title": "The Greatest Showman",
+    "year": 2017,
+    "genre": "Musical",
+    "clue": "An ambitious dreamer builds a spectacular circus act and gathers misfits into a family under the big top."
+  },
+  {
+    "title": "Rocketman",
+    "year": 2019,
+    "genre": "Musical",
+    "clue": "A flamboyant piano prodigy rises to rock stardom while battling addiction and desperate loneliness."
+  },
+  {
+    "title": "Wonder",
+    "year": 2017,
+    "genre": "Drama",
+    "clue": "A boy born with a facial difference attends school for the first time and slowly wins over his classmates."
+  },
+  {
+    "title": "Bohemian Rhapsody",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "A flamboyant singer leads his band from obscurity to global fame while struggling with his identity."
+  },
+  {
+    "title": "Everything Everywhere All at Once",
+    "year": 2022,
+    "genre": "Sci-Fi",
+    "clue": "A laundromat owner leaps across parallel lives to prevent a force from ending all of reality."
+  },
+  {
+    "title": "No Time to Die",
+    "year": 2021,
+    "genre": "Action",
+    "clue": "A retired spy is pulled back when a villain releases a weapon built from engineered DNA strands."
+  },
+  {
+    "title": "The Batman",
+    "year": 2022,
+    "genre": "Crime",
+    "clue": "A masked vigilante hunts a methodical killer who leaves riddles at each murder scene in the city."
+  },
+  {
+    "title": "Top Gun Maverick",
+    "year": 2022,
+    "genre": "Action",
+    "clue": "A legendary naval pilot trains elite recruits for a near-impossible low-altitude strike mission."
+  },
+  {
+    "title": "Oppenheimer",
+    "year": 2023,
+    "genre": "Drama",
+    "clue": "A physicist leads a secret wartime project to build a weapon that reshapes all of global history."
+  },
+  {
+    "title": "Barbie",
+    "year": 2023,
+    "genre": "Comedy",
+    "clue": "A perfect plastic resident ventures into the real world and confronts mortality and her own identity."
+  },
+  {
+    "title": "Killers of the Flower Moon",
+    "year": 2023,
+    "genre": "Crime",
+    "clue": "Oil-rich Osage members are murdered in 1920s Oklahoma as federal agents slowly uncover a conspiracy."
+  },
+  {
+    "title": "Past Lives",
+    "year": 2023,
+    "genre": "Romance",
+    "clue": "Two childhood sweethearts reconnect over decades across continents, haunted by what might have been."
+  },
+  {
+    "title": "Saltburn",
+    "year": 2023,
+    "genre": "Thriller",
+    "clue": "A scholarship student becomes dangerously obsessed with a wealthy classmate's aristocratic family estate."
+  },
+  {
+    "title": "Poor Things",
+    "year": 2023,
+    "genre": "Fantasy",
+    "clue": "A woman reborn with an infant's mind escapes her creator and explores Victorian Europe with wild freedom."
+  },
+  {
+    "title": "The Zone of Interest",
+    "year": 2023,
+    "genre": "Drama",
+    "clue": "A family tends a garden and raises children while atrocities proceed just beyond their garden wall."
+  },
+  {
+    "title": "Conclave",
+    "year": 2024,
+    "genre": "Thriller",
+    "clue": "A cardinal oversees a secretive Vatican election as damaging revelations surface about each candidate."
+  },
+  {
+    "title": "Alien Romulus",
+    "year": 2024,
+    "genre": "Horror",
+    "clue": "Young colonists scavenging an abandoned space station awaken a deadly creature that hunts each of them."
+  },
+  {
+    "title": "Avatar The Way of Water",
+    "year": 2022,
+    "genre": "Sci-Fi",
+    "clue": "A warrior and his family seek refuge among ocean-dwelling clans to escape relentless colonial invaders."
+  },
+  {
+    "title": "Black Panther Wakanda Forever",
+    "year": 2022,
+    "genre": "Action",
+    "clue": "A grieving African kingdom faces a new underwater civilization threatening war over a precious metal."
+  },
+  {
+    "title": "Amélie",
+    "year": 2001,
+    "genre": "Romance",
+    "clue": "A shy Parisian waitress secretly engineers happiness for strangers while avoiding her own love story."
+  },
+  {
+    "title": "Life is Beautiful",
+    "year": 1997,
+    "genre": "Drama",
+    "clue": "A Jewish father uses comedy and invention to shield his young son from the horrors of a Nazi camp."
+  },
+  {
+    "title": "Run Lola Run",
+    "year": 1998,
+    "genre": "Thriller",
+    "clue": "A woman races through Berlin three times in twenty minutes to save her boyfriend from criminals."
+  },
+  {
+    "title": "Hero",
+    "year": 2002,
+    "genre": "Action",
+    "clue": "A nameless swordsman recounts three versions of how he defeated the emperor's most feared assassins."
+  },
+  {
+    "title": "3 Idiots",
+    "year": 2009,
+    "genre": "Comedy",
+    "clue": "Two friends search for a missing engineering classmate whose free-spirited wisdom once upended their college."
+  },
+  {
+    "title": "Dangal",
+    "year": 2016,
+    "genre": "Drama",
+    "clue": "A retired wrestler trains his two daughters to become international champions against all social expectations."
+  },
+  {
+    "title": "Lagaan",
+    "year": 2001,
+    "genre": "Drama",
+    "clue": "Drought-stricken Indian villagers challenge British colonials to a cricket match to cancel their taxes."
+  },
+  {
+    "title": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "genre": "Romance",
+    "clue": "Two young Indians fall in love on a European trip and fight tradition to be together."
+  },
+  {
+    "title": "RRR",
+    "year": 2022,
+    "genre": "Action",
+    "clue": "Two real-life Indian revolutionaries forge a secret alliance inside the British colonial capital."
+  },
+  {
+    "title": "Sholay",
+    "year": 1975,
+    "genre": "Western",
+    "clue": "A retired officer recruits two roguish criminals to rid his village of a brutal bandit chieftain."
+  },
+  {
+    "title": "Dil Chahta Hai",
+    "year": 2001,
+    "genre": "Comedy",
+    "clue": "Three inseparable college friends drift apart as romance and adult life gradually test their bond."
+  },
+  {
+    "title": "Train to Busan",
+    "year": 2016,
+    "genre": "Horror",
+    "clue": "A father and daughter fight to survive a zombie outbreak spreading through a speeding railway carriage."
+  },
+  {
+    "title": "The Battle of Algiers",
+    "year": 1966,
+    "genre": "War",
+    "clue": "French paratroopers and Algerian militants wage a brutal urban insurgency through anonymous city streets."
+  },
+  {
+    "title": "Bicycle Thieves",
+    "year": 1948,
+    "genre": "Drama",
+    "clue": "A desperate Roman father and his young son search the city for a stolen bike they need to survive."
+  },
+  {
+    "title": "8½",
+    "year": 1963,
+    "genre": "Drama",
+    "clue": "A celebrated director retreats into memory and fantasy while unable to begin his next film."
+  },
+  {
+    "title": "Wild Strawberries",
+    "year": 1957,
+    "genre": "Drama",
+    "clue": "An elderly professor reflects on a life of emotional distance during a long car journey to accept an award."
+  },
+  {
+    "title": "Breathless",
+    "year": 1960,
+    "genre": "Crime",
+    "clue": "A small-time French thief kills a policeman then drifts through Paris with an American girl beside him."
+  },
+  {
+    "title": "Au Revoir Les Enfants",
+    "year": 1987,
+    "genre": "Drama",
+    "clue": "A French boarding school boy befriends a quiet new student harboring a dangerous wartime secret."
+  },
+  {
+    "title": "Tokyo Story",
+    "year": 1953,
+    "genre": "Drama",
+    "clue": "Elderly parents visit their adult children in the city and find polite indifference where warmth should be."
+  },
+  {
+    "title": "Metropolis",
+    "year": 1927,
+    "genre": "Sci-Fi",
+    "clue": "An underground workforce labors beneath a gleaming future city until a robot incites revolution below."
+  },
+  {
+    "title": "Fanny and Alexander",
+    "year": 1982,
+    "genre": "Drama",
+    "clue": "Two Swedish siblings experience a magical childhood that shatters when their widowed mother remarries a cold bishop."
+  },
+  {
+    "title": "Central Station",
+    "year": 1998,
+    "genre": "Drama",
+    "clue": "A retired schoolteacher accompanies a young orphan across Brazil to find the father he never knew."
+  },
+  {
+    "title": "Y Tu Mama También",
+    "year": 2001,
+    "genre": "Drama",
+    "clue": "Two privileged Mexican teens drive an older woman to a mythical beach and lose their innocence along the way."
+  },
+  {
+    "title": "The Sea Inside",
+    "year": 2004,
+    "genre": "Drama",
+    "clue": "A paralyzed Spanish sailor fights courts and his own family for the right to end his life with dignity."
+  },
+  {
+    "title": "Incendies",
+    "year": 2010,
+    "genre": "Drama",
+    "clue": "Twins travel to the Middle East following their mother's cryptic will and uncover a devastating family secret."
+  },
+  {
+    "title": "Capernaum",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "A twelve-year-old Lebanese boy sues his parents for bringing him into a life of poverty and neglect."
+  },
+  {
+    "title": "Mustang",
+    "year": 2015,
+    "genre": "Drama",
+    "clue": "Five orphaned sisters in rural Turkey are confined and wed off one by one after a moment of innocent play."
+  },
+  {
+    "title": "Portrait of a Lady on Fire",
+    "year": 2019,
+    "genre": "Romance",
+    "clue": "A female painter and her reluctant subject fall in love on a remote Breton island in the eighteenth century."
+  },
+  {
+    "title": "Come and See",
+    "year": 1985,
+    "genre": "War",
+    "clue": "A Belarusian teenager joins the resistance and witnesses Nazi massacres that age him beyond recognition."
+  },
+  {
+    "title": "Grave of the Fireflies",
+    "year": 1988,
+    "genre": "Animation",
+    "clue": "Two orphaned Japanese siblings struggle to survive the brutal final months of the Second World War."
+  },
+  {
+    "title": "Persepolis",
+    "year": 2007,
+    "genre": "Animation",
+    "clue": "A spirited Iranian girl comes of age through revolution, exile in Europe, and a painful homecoming."
+  },
+  {
+    "title": "The Farewell",
+    "year": 2019,
+    "genre": "Drama",
+    "clue": "A Chinese American woman returns to China for a fake wedding staged to hide a terminal diagnosis from her grandmother."
+  },
+  {
+    "title": "Nomadland",
+    "year": 2021,
+    "genre": "Drama",
+    "clue": "A widow sells her belongings after a factory town disappears and drifts across the American West in a van."
+  },
+  {
+    "title": "The Power of the Dog",
+    "year": 2021,
+    "genre": "Drama",
+    "clue": "A brutal Montana rancher torments his brother's new wife and her son until something shifts between them."
+  },
+  {
+    "title": "Belfast",
+    "year": 2021,
+    "genre": "Drama",
+    "clue": "A young boy grows up amid sectarian street violence in 1960s Northern Ireland as his family considers leaving."
+  },
+  {
+    "title": "CODA",
+    "year": 2021,
+    "genre": "Drama",
+    "clue": "The only hearing member of a deaf fishing family risks her parents' livelihood to pursue a gift for singing."
+  },
+  {
+    "title": "Aftersun",
+    "year": 2022,
+    "genre": "Drama",
+    "clue": "A woman revisits old footage from a Turkish holiday and senses a sorrow in her young father she missed as a child."
+  },
+  {
+    "title": "The Banshees of Inisherin",
+    "year": 2022,
+    "genre": "Drama",
+    "clue": "A quiet Irish islander is devastated when his only friend abruptly ends their friendship without explanation."
+  },
+  {
+    "title": "Tár",
+    "year": 2022,
+    "genre": "Drama",
+    "clue": "A celebrated orchestral conductor's carefully constructed life collapses after allegations surface about her conduct."
+  },
+  {
+    "title": "Asteroid City",
+    "year": 2023,
+    "genre": "Comedy",
+    "clue": "A televised science competition in a desert town is interrupted by an alien visitor in this play-within-a-film."
+  },
+  {
+    "title": "American Fiction",
+    "year": 2023,
+    "genre": "Comedy",
+    "clue": "A frustrated Black novelist writes a deliberately offensive parody that becomes an unexpected bestseller."
+  },
+  {
+    "title": "Priscilla",
+    "year": 2023,
+    "genre": "Drama",
+    "clue": "A teenage girl recalls her isolated, controlling marriage to the most famous musician in the world."
+  },
+  {
+    "title": "May December",
+    "year": 2023,
+    "genre": "Drama",
+    "clue": "An actress researching a tabloid scandal immerses herself in the life of the woman she will portray."
+  },
+  {
+    "title": "All of Us Strangers",
+    "year": 2023,
+    "genre": "Romance",
+    "clue": "A lonely screenwriter revisits his childhood home and finds his long-dead parents still living there."
+  },
+  {
+    "title": "Fallen Leaves",
+    "year": 2023,
+    "genre": "Romance",
+    "clue": "Two lonely working-class Finns keep crossing paths and stumbling toward a relationship against all odds."
+  },
+  {
+    "title": "Monster",
+    "year": 2023,
+    "genre": "Drama",
+    "clue": "A school incident is examined from three perspectives, each revealing a different truth about the children involved."
+  },
+  {
+    "title": "Perfect Days",
+    "year": 2023,
+    "genre": "Drama",
+    "clue": "A Tokyo public restroom cleaner finds quiet beauty in routine, trees, and old cassette tapes."
+  },
+  {
+    "title": "The Substance",
+    "year": 2024,
+    "genre": "Horror",
+    "clue": "A fitness celebrity injects a serum that generates a younger double, and the two women fight over their shared body."
+  },
+  {
+    "title": "Anora",
+    "year": 2024,
+    "genre": "Drama",
+    "clue": "A New York dancer marries a young Russian heir impulsively, then watches his family arrive to undo it."
+  },
+  {
+    "title": "A Real Pain",
+    "year": 2024,
+    "genre": "Drama",
+    "clue": "Two mismatched cousins travel to Poland on a Holocaust remembrance trip and excavate their own grief."
+  },
+  {
+    "title": "Nickel Boys",
+    "year": 2024,
+    "genre": "Drama",
+    "clue": "Two students survive a brutal Florida reform school in the 1960s and carry the trauma into their adult lives."
+  },
+  {
+    "title": "The Wild Robot",
+    "year": 2024,
+    "genre": "Animation",
+    "clue": "A machine washed ashore on a wildlife island must learn to parent an orphaned gosling to survive the seasons."
+  },
+  {
+    "title": "Flow",
+    "year": 2024,
+    "genre": "Animation",
+    "clue": "A solitary cat joins other animals aboard a small boat as rising floodwaters consume the entire world."
+  },
+  {
+    "title": "Blitz",
+    "year": 2024,
+    "genre": "War",
+    "clue": "A mother and her mixed-race son are separated during the German bombing of London in World War Two."
+  },
+  {
+    "title": "September 5",
+    "year": 2024,
+    "genre": "Thriller",
+    "clue": "An American broadcast team covers the 1972 Munich Olympic hostage crisis live with no playbook at all."
+  },
+  {
+    "title": "Love Lies Bleeding",
+    "year": 2024,
+    "genre": "Thriller",
+    "clue": "A reclusive gym manager falls for a bodybuilder passing through town and is drawn into her family's violence."
+  },
+  {
+    "title": "I Saw the TV Glow",
+    "year": 2024,
+    "genre": "Horror",
+    "clue": "Two suburban teenagers become obsessed with a cancelled show and begin to doubt their own reality."
+  },
+  {
+    "title": "The Brutalist",
+    "year": 2024,
+    "genre": "Drama",
+    "clue": "A Hungarian architect arrives in postwar America and spends decades on a monumental building commission."
+  },
+  {
+    "title": "Emilia Pérez",
+    "year": 2024,
+    "genre": "Musical",
+    "clue": "A Mexican cartel boss enlists a lawyer to help her secretly transition and vanish into a new life."
+  },
+  {
+    "title": "The Room Next Door",
+    "year": 2024,
+    "genre": "Drama",
+    "clue": "A terminally ill war correspondent asks an estranged friend to be present when she chooses to die."
+  },
+  {
+    "title": "Nosferatu",
+    "year": 2024,
+    "genre": "Horror",
+    "clue": "A young man's voyage to a Transylvanian count begins the methodical destruction of everyone he loves."
+  },
+  {
+    "title": "Dune Part Two",
+    "year": 2024,
+    "genre": "Sci-Fi",
+    "clue": "A desert-born warrior fulfills a messianic prophecy and leads indigenous clans against imperial occupation."
+  },
+  {
+    "title": "Inside Out 2",
+    "year": 2024,
+    "genre": "Animation",
+    "clue": "New emotions crowd a teenager's control room as adolescence threatens to displace her core sense of self."
+  },
+  {
+    "title": "American History X",
+    "year": 1998,
+    "genre": "Drama",
+    "clue": "A reformed neo-Nazi tries to prevent his younger brother from repeating his violent mistakes."
+  },
+  {
+    "title": "Twelve Monkeys",
+    "year": 1995,
+    "genre": "Sci-Fi",
+    "clue": "A prisoner is sent back in time to gather information about a virus that wiped out most of humanity."
+  },
+  {
+    "title": "Trainspotting",
+    "year": 1996,
+    "genre": "Drama",
+    "clue": "A young heroin addict and his chaotic friends in Edinburgh try and mostly fail to get clean."
+  },
+  {
+    "title": "Magnolia",
+    "year": 1999,
+    "genre": "Drama",
+    "clue": "Nine interconnected characters in the San Fernando Valley collide over a single fateful day."
+  },
+  {
+    "title": "Donnie Darko",
+    "year": 2001,
+    "genre": "Sci-Fi",
+    "clue": "A troubled teenager is visited by a figure in a rabbit costume who predicts the end of the world."
+  },
+  {
+    "title": "Enemy",
+    "year": 2013,
+    "genre": "Thriller",
+    "clue": "A history professor discovers his exact physical double in a bit-part actor and grows obsessed."
+  },
+  {
+    "title": "Tenet",
+    "year": 2020,
+    "genre": "Action",
+    "clue": "A secret agent travels through a world where entropy can be reversed to prevent a future war."
+  },
+  {
+    "title": "The Lighthouse",
+    "year": 2019,
+    "genre": "Horror",
+    "clue": "Two isolated keepers on a remote New England rock descend into madness over a guarded lamp."
+  },
+  {
+    "title": "Green Room",
+    "year": 2015,
+    "genre": "Thriller",
+    "clue": "A punk band witnesses a murder at a neo-Nazi venue and must fight to survive being silenced."
+  },
+  {
+    "title": "Sorry to Bother You",
+    "year": 2018,
+    "genre": "Comedy",
+    "clue": "A Black telemarketer finds success by using a white voice but uncovers a horrifying corporate secret."
+  },
+  {
+    "title": "Eighth Grade",
+    "year": 2018,
+    "genre": "Drama",
+    "clue": "An anxious thirteen-year-old girl navigates the painful final week of middle school."
+  },
+  {
+    "title": "First Reformed",
+    "year": 2017,
+    "genre": "Drama",
+    "clue": "A minister at a historic New York church spirals into crisis after counseling a suicidal young man."
+  },
+  {
+    "title": "Nope",
+    "year": 2022,
+    "genre": "Horror",
+    "clue": "Sibling ranchers on a remote California property encounter an extraterrestrial predator in the sky."
+  },
+  {
+    "title": "Licorice Pizza",
+    "year": 2021,
+    "genre": "Comedy",
+    "clue": "A teen entrepreneur and a photographer's assistant orbit each other in 1970s San Fernando Valley."
+  },
+  {
+    "title": "Spencer",
+    "year": 2021,
+    "genre": "Drama",
+    "clue": "A princess spends a painful Christmas weekend at the royal family's estate wrestling with her future."
+  },
+  {
+    "title": "Pig",
+    "year": 2021,
+    "genre": "Drama",
+    "clue": "A reclusive truffle hunter returns to Portland after his beloved foraging companion is stolen."
+  },
+  {
+    "title": "The Card Counter",
+    "year": 2021,
+    "genre": "Thriller",
+    "clue": "A stoic former soldier with a secret past drifts through casinos until a young man unsettles his routine."
+  },
+  {
+    "title": "C'mon C'mon",
+    "year": 2021,
+    "genre": "Drama",
+    "clue": "A radio journalist unexpectedly becomes a caretaker for his spirited young nephew across American cities."
+  },
+  {
+    "title": "Three Billboards",
+    "year": 2017,
+    "genre": "Crime",
+    "clue": "A grieving mother rents roadside signs to shame cops into solving her daughter's murder."
+  }
+]
